@@ -24,7 +24,7 @@
       },
       "custom": {
         "label": "Selbst gehostetes Relay",
-        "caption": "Eigenen Relay-Server statt dem von Fylink verwenden."
+        "caption": "Eigenen Relay-Server statt dem von AlterSend verwenden."
       },
       "off": {
         "label": "Kein Relay",

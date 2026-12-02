@@ -76,7 +76,7 @@
     "notNow": "Plus tard"
   },
   "whatsNew": {
-    "heading": "Nouveautés d’Fylink {{version}}",
+    "heading": "Nouveautés de Fylink {{version}}",
     "subtitle_one": "Une chose à savoir.",
     "subtitle_other": "{{count}} choses à savoir.",
     "rate": {

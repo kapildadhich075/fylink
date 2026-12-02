@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Fylink 릴레이",
-        "caption": "직접 연결이 실패하면 전송이 Fylink 릴레이를 통해 이루어집니다. 파일은 종단 간 암호화가 유지됩니다."
+        "label": "AlterSend 릴레이",
+        "caption": "직접 연결이 실패하면 전송이 AlterSend 릴레이를 통해 이루어집니다. 파일은 종단 간 암호화가 유지됩니다."
       },
       "custom": {
         "label": "셀프 호스팅 릴레이",
-        "caption": "Fylink 대신 내 릴레이 서버를 사용합니다."
+        "caption": "AlterSend 대신 내 릴레이 서버를 사용합니다."
       },
       "off": {
         "label": "릴레이 없음",
@@ -44,7 +44,7 @@
           "caption": "릴레이에 연결할 수 없으면 전송이 대기합니다."
         },
         "altersend": {
-          "label": "필요하면 Fylink 릴레이 사용",
+          "label": "필요하면 AlterSend 릴레이 사용",
           "caption": "릴레이가 중단돼도 전송이 계속됩니다."
         }
       },

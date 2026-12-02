@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Relé de Fylink",
-        "caption": "Cuando falla la conexión directa, la transferencia pasa por el relé de Fylink. Los archivos siguen cifrados de extremo a extremo."
+        "label": "Relé de AlterSend",
+        "caption": "Cuando falla la conexión directa, la transferencia pasa por el relé de AlterSend. Los archivos siguen cifrados de extremo a extremo."
       },
       "custom": {
         "label": "Relé autoalojado",
-        "caption": "Usa tu propio servidor de relé en lugar del de Fylink."
+        "caption": "Usa tu propio servidor de relé en lugar del de AlterSend."
       },
       "off": {
         "label": "Sin relé",
@@ -44,7 +44,7 @@
           "caption": "Si tu relé no está disponible, la transferencia espera."
         },
         "altersend": {
-          "label": "Usar el relé de Fylink si hace falta",
+          "label": "Usar el relé de AlterSend si hace falta",
           "caption": "Las transferencias siguen funcionando si tu relé falla."
         }
       },

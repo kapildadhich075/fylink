@@ -37,7 +37,7 @@
     },
     "searching": {
       "title": "Recherche de l’expéditeur",
-      "description": "Vérifiez qu’Fylink est ouvert sur son appareil. Cela peut prendre jusqu’à une minute.",
+      "description": "Vérifiez que Fylink est ouvert sur son appareil. Cela peut prendre jusqu’à une minute.",
       "label": "Recherche"
     },
     "reaching": {
@@ -171,7 +171,7 @@
     "peerUnreachable": {
       "label": "Introuvable",
       "title": "Expéditeur introuvable",
-      "description": "Vérifiez le code et assurez-vous qu’Fylink est ouvert sur son appareil."
+      "description": "Vérifiez le code et assurez-vous que Fylink est ouvert sur son appareil."
     },
     "directBlocked": {
       "label": "Bloquée",

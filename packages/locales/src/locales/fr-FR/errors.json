@@ -14,7 +14,7 @@
   "transfer": {
     "invalidTopic": "Le code de connexion est invalide.",
     "joinFailed": "Impossible de rejoindre la session.",
-    "peerUnreachable": "Expéditeur introuvable. Vérifiez le code et assurez-vous qu’Fylink est ouvert sur son appareil.",
+    "peerUnreachable": "Expéditeur introuvable. Vérifiez le code et assurez-vous que Fylink est ouvert sur son appareil.",
     "relayBusy": "Connexion impossible. La connexion directe n’a pas fonctionné et le relais est saturé. Essayez un autre réseau sur l’un des appareils.",
     "relayBusyFree": "Connexion impossible. La connexion directe n’a pas fonctionné et le relais est saturé. Essayez un autre réseau sur l’un des appareils, ou passez à Pro.",
     "directBlocked": "Expéditeur trouvé, mais vos réseaux ont bloqué la connexion. Désactiver un VPN ou changer de réseau, par exemple pour les données mobiles, aide généralement.",

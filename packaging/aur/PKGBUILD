@@ -43,7 +43,7 @@ EOF
   install -Dm644 /dev/stdin "$pkgdir/usr/share/applications/altersend.desktop" <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=AlterSend
+Name=Fylink
 Comment=Private peer-to-peer file transfer
 Exec=altersend %U
 Icon=altersend

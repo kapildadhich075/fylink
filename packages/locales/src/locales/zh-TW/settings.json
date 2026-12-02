@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Fylink 中繼",
-        "caption": "當直連失敗時，傳輸會透過 Fylink 的中繼進行。檔案仍維持端對端加密。"
+        "label": "AlterSend 中繼",
+        "caption": "當直連失敗時，傳輸會透過 AlterSend 的中繼進行。檔案仍維持端對端加密。"
       },
       "custom": {
         "label": "自架中繼",
-        "caption": "使用你自己的中繼伺服器，而不是 Fylink 的。"
+        "caption": "使用你自己的中繼伺服器，而不是 AlterSend 的。"
       },
       "off": {
         "label": "不使用中繼",
@@ -44,7 +44,7 @@
           "caption": "如果無法連上你的中繼，傳輸將等待。"
         },
         "altersend": {
-          "label": "必要時使用 Fylink 中繼",
+          "label": "必要時使用 AlterSend 中繼",
           "caption": "你的中繼無法使用時，傳輸仍能繼續。"
         }
       },

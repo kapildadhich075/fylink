@@ -24,7 +24,7 @@
       },
       "custom": {
         "label": "Relay self-hosted",
-        "caption": "Usa il tuo server relay invece di quello di Fylink."
+        "caption": "Usa il tuo server relay invece di quello di AlterSend."
       },
       "off": {
         "label": "Nessun relay",

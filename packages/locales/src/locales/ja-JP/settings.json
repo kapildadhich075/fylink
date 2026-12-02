@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Fylinkリレー",
-        "caption": "直接接続できない場合、転送はFylinkのリレーを経由します。ファイルはエンドツーエンドで暗号化されたままです。"
+        "label": "AlterSendリレー",
+        "caption": "直接接続できない場合、転送はAlterSendのリレーを経由します。ファイルはエンドツーエンドで暗号化されたままです。"
       },
       "custom": {
         "label": "セルフホストリレー",
-        "caption": "Fylinkの代わりに自分のリレーサーバーを使用します。"
+        "caption": "AlterSendの代わりに自分のリレーサーバーを使用します。"
       },
       "off": {
         "label": "リレーなし",
@@ -44,7 +44,7 @@
           "caption": "リレーに接続できない場合、転送は待機します。"
         },
         "altersend": {
-          "label": "必要ならFylinkのリレーを使う",
+          "label": "必要ならAlterSendのリレーを使う",
           "caption": "リレーが停止しても転送は継続されます。"
         }
       },

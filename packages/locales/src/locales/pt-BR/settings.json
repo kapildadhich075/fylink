@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Retransmissor da Fylink",
-        "caption": "Quando a conexão direta falha, a transferência passa pelo retransmissor da Fylink. Os arquivos permanecem criptografados de ponta a ponta."
+        "label": "Retransmissor da AlterSend",
+        "caption": "Quando a conexão direta falha, a transferência passa pelo retransmissor da AlterSend. Os arquivos permanecem criptografados de ponta a ponta."
       },
       "custom": {
         "label": "Retransmissor auto-hospedado",
-        "caption": "Use o seu próprio servidor retransmissor em vez do da Fylink."
+        "caption": "Use o seu próprio servidor retransmissor em vez do da AlterSend."
       },
       "off": {
         "label": "Sem retransmissor",
@@ -44,7 +44,7 @@
           "caption": "Se o seu retransmissor estiver inacessível, a transferência aguarda."
         },
         "altersend": {
-          "label": "Usar o retransmissor da Fylink se preciso",
+          "label": "Usar o retransmissor da AlterSend se preciso",
           "caption": "As transferências continuam se o seu retransmissor cair."
         }
       },

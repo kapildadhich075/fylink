@@ -19,12 +19,12 @@
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Relais Fylink",
-        "caption": "Quand la connexion directe échoue, le transfert passe par le relais d’Fylink. Les fichiers restent chiffrés de bout en bout."
+        "label": "Relais AlterSend",
+        "caption": "Quand la connexion directe échoue, le transfert passe par le relais d’AlterSend. Les fichiers restent chiffrés de bout en bout."
       },
       "custom": {
         "label": "Relais auto-hébergé",
-        "caption": "Utilisez votre propre serveur relais au lieu de celui d’Fylink."
+        "caption": "Utilisez votre propre serveur relais au lieu de celui d’AlterSend."
       },
       "off": {
         "label": "Aucun relais",
@@ -44,7 +44,7 @@
           "caption": "Si votre relais est injoignable, le transfert attend."
         },
         "altersend": {
-          "label": "Utiliser le relais d’Fylink si besoin",
+          "label": "Utiliser le relais d’AlterSend si besoin",
           "caption": "Les transferts continuent si votre relais est en panne."
         }
       },
@@ -66,7 +66,7 @@
     "privacyPolicy": "Politique de confidentialité",
     "privacyPolicyHint": "Comment Fylink gère vos données",
     "terms": "Conditions d’utilisation",
-    "termsHint": "Règles d’utilisation d’Fylink",
+    "termsHint": "Règles d’utilisation de Fylink",
     "website": "Site Web",
     "connection": "Relais"
   },

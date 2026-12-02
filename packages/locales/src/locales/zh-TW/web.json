@@ -28,7 +28,7 @@
     "inAppWarning": "此瀏覽器無法儲存下載內容。請在 Safari 或 Chrome 中開啟連結以接收檔案。"
   },
   "errors": {
-    "relayUnreachable": "無法連線至 Fylink 中繼。請檢查網路連線後重試。",
+    "relayUnreachable": "無法連線至 AlterSend 中繼。請檢查網路連線後重試。",
     "senderNotFound": "找不到寄件者 — 請確認對方正在共享。",
     "nothingShared": "已連線，但寄件者未共享任何內容。",
     "connectionFailed": "連線已中斷——傳送方可能已停止共享。請重試。"

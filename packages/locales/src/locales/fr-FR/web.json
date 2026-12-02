@@ -28,7 +28,7 @@
     "inAppWarning": "Ce navigateur ne peut pas enregistrer les téléchargements. Ouvrez le lien dans Safari ou Chrome pour recevoir vos fichiers."
   },
   "errors": {
-    "relayUnreachable": "Impossible de joindre le relais Fylink. Vérifiez votre connexion et réessayez.",
+    "relayUnreachable": "Impossible de joindre le relais AlterSend. Vérifiez votre connexion et réessayez.",
     "senderNotFound": "Expéditeur introuvable — vérifiez qu’il est bien en train de partager.",
     "nothingShared": "Connecté, mais l’expéditeur n’a rien partagé.",
     "connectionFailed": "Connexion perdue — l’expéditeur a peut-être arrêté le partage. Réessayez."

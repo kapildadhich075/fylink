@@ -21,23 +21,23 @@ npm ci
 npm run build:libs
 ```
 
-| Target | Command | Notes |
-| --- | --- | --- |
-| Desktop | `npm run desktop:dev` | Electron on macOS, Windows, and Linux |
-| Mobile | `npm run mobile:start` | Use a native Expo development build. See the [mobile guide](apps/mobile/README.md). |
+| Target           | Command                   | Notes                                                                                          |
+| ---------------- | ------------------------- | ---------------------------------------------------------------------------------------------- |
+| Desktop          | `npm run desktop:dev`     | Electron on macOS, Windows, and Linux                                                          |
+| Mobile           | `npm run mobile:start`    | Use a native Expo development build. See the [mobile guide](apps/mobile/README.md).            |
 | Browser receiver | `npm run dev -w apps/web` | Open the URL printed by Vite. Set `VITE_PRODUCT_NAME` to override the receiver's display name. |
-| Organization API | `npm start -w apps/api` | Configure PostgreSQL and Clerk first. See the [API guide](apps/api/README.md). |
+| Organization API | `npm start -w apps/api`   | Configure PostgreSQL and Clerk first. See the [API guide](apps/api/README.md).                 |
 
 Run `npm run db:generate -w apps/api` before running the full test suite with `npm test`.
 
 ## Repository
 
-| Path | Purpose |
-| --- | --- |
-| `apps/desktop`, `apps/mobile`, `apps/web` | Native clients and browser receiver |
-| `apps/api` | Organization control plane |
-| `packages/core`, `packages/drive` | Bare worklet, peer discovery, encrypted connections, and chunked transfers |
-| `packages/domain`, `packages/components`, `packages/locales` | Shared application state, UI, and translations |
+| Path                                                         | Purpose                                                                    |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| `apps/desktop`, `apps/mobile`, `apps/web`                    | Native clients and browser receiver                                        |
+| `apps/api`                                                   | Organization control plane                                                 |
+| `packages/core`, `packages/drive`                            | Bare worklet, peer discovery, encrypted connections, and chunked transfers |
+| `packages/domain`, `packages/components`, `packages/locales` | Shared application state, UI, and translations                             |
 
 The [repository audit](docs/architecture/repository-audit.md) records the upstream baseline. The [data-flow guide](docs/architecture/data-flow.md) describes how file transfers and the account API operate independently.
 

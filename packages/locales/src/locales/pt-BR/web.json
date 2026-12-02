@@ -28,7 +28,7 @@
     "inAppWarning": "Este navegador não consegue salvar downloads. Abra o link no Safari ou Chrome para receber seus arquivos."
   },
   "errors": {
-    "relayUnreachable": "Não foi possível acessar o retransmissor do Fylink. Verifique sua conexão e tente novamente.",
+    "relayUnreachable": "Não foi possível acessar o retransmissor do AlterSend. Verifique sua conexão e tente novamente.",
     "senderNotFound": "Remetente não encontrado — verifique se ele está compartilhando.",
     "nothingShared": "Conectado, mas o remetente não compartilhou nada.",
     "connectionFailed": "Conexão perdida — o remetente pode ter parado de compartilhar. Tente novamente."
