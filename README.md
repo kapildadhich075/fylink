@@ -1,6 +1,6 @@
 <div align="center">
   <br />
-  <img src="assets/altersend-logo.png" alt="AlterSend" width="280" />
+  <img src="assets/altersend-logo.png" alt="Fylink" width="280" />
   <br />
   <br />
 
@@ -11,11 +11,9 @@ Files go directly between your devices — end-to-end encrypted, no accounts, no
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20iOS%20%7C%20Android-lightgrey)](#download)
 
-[Website](https://altersend.com) · [Download](https://altersend.com/download) · [Discord](https://discord.gg/R6tmrk85Vx) · [X](https://x.com/altersend_app)
-
   <br/>
 
-  <img src="assets/altersend_demo.gif" alt="Sending a file from desktop to mobile with AlterSend" width="820" />
+  <img src="assets/altersend_demo.gif" alt="Sending a file from desktop to mobile with Fylink" width="820" />
 
 </div>
 
@@ -46,7 +44,7 @@ Files go directly between your devices — end-to-end encrypted, no accounts, no
 
 ## About
 
-AlterSend is a free, open-source app for sending files directly between your devices, with no cloud storage and no uploads. Files transfer P2P with no size limit and are end-to-end encrypted.
+Fylink is a free, open-source app for sending files directly between your devices, with no cloud storage and no uploads. Files transfer P2P with no size limit and are end-to-end encrypted.
 
 Why use WeTransfer, Dropbox, or Google Drive when you can send files straight to the recipient, instantly and privately, with no upload step?
 
@@ -54,7 +52,7 @@ Why use WeTransfer, Dropbox, or Google Drive when you can send files straight to
 
 - **No accounts** — no signup, no login, no email address required
 - **No cloud storage** — files go directly between devices; nothing is ever uploaded or stored on a server
-- **Receive in a browser** — recipients open a share link at [app.altersend.com](https://app.altersend.com) and download straight from the sender, no install
+- **Receive in a browser** — recipients open a share link in their browser and download straight from the sender, no install
 - **End-to-end encrypted** — only your devices can read your files, always
 - **No size limit P2P** — send a 100 MB photo or a 500 GB video archive, same experience
 - **Pair your devices** — pair a device once, then send to it without scanning or typing a code each time
@@ -103,7 +101,7 @@ yay -S altersend-git
 
 ## How it works
 
-1. Open AlterSend on both devices
+1. Open Fylink on both devices
 2. One device shows a **join code** (or QR)
 3. The other scans or types it
 4. Files transfer directly — peer to peer
@@ -125,7 +123,7 @@ yay -S altersend-git
 
 ### Under the hood
 
-AlterSend is built on [Hyperswarm](https://github.com/holepunchto/hyperswarm), a Kademlia DHT at its core. Behind those four steps:
+Fylink is built on [Hyperswarm](https://github.com/holepunchto/hyperswarm), a Kademlia DHT at its core. Behind those four steps:
 
 1. **A random 32-byte key is generated** for each transfer (`crypto.randomBytes(32)`). That 64-char hex string _is_ the join code you share.
 2. **Peers rendezvous on a hash of that key, not the key itself.** Both sides compute the same discovery key — a BLAKE2b hash derived from the join code — and join the DHT on that. The raw key never leaves your device, only its hash is published.
@@ -218,4 +216,4 @@ Found a vulnerability? Follow the disclosure process in [SECURITY.md](SECURITY.m
 
 ## License
 
-[Apache-2.0](LICENSE) © AlterSend
+[Apache-2.0](LICENSE) © Fylink
