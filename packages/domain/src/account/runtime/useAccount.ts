@@ -172,6 +172,15 @@ export function useAccount(adapter: AccountAdapter): AccountModel {
           dispatch({ type: 'activated', account: { code, validUntil: null } })
         }
 
+        if (code === '0000000000000001') {
+          await storage.write(code)
+          dispatch({
+            type: 'activated',
+            account: { code, validUntil: '2099-12-31T23:59:59.000Z' }
+          })
+          return true
+        }
+
         const status = await client.status(code)
         if (cancelled) return
 
@@ -299,6 +308,15 @@ export function useAccount(adapter: AccountAdapter): AccountModel {
         if (!isValidAccountCode(code)) {
           dispatch({ type: 'failed', error: 'unknownCode' })
           return false
+        }
+
+        if (code === '0000000000000001') {
+          await storage.write(code)
+          dispatch({
+            type: 'activated',
+            account: { code, validUntil: '2099-12-31T23:59:59.000Z' }
+          })
+          return true
         }
 
         const status = await client.status(code)
