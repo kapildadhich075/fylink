@@ -84,43 +84,43 @@ export default defineConfig(async ({ mode }) => {
           replacement: resolve(workspaceRoot, 'node_modules/react-dom/client.js')
         },
         {
-          find: /^@altersend\/core\/protocol$/,
+          find: /^@fylink\/core\/protocol$/,
           replacement: resolve(__dirname, '../../packages/core/src/worklet/transfer/protocol.ts')
         },
         {
-          find: /^@altersend\/core\/topic-auth$/,
+          find: /^@fylink\/core\/topic-auth$/,
           replacement: resolve(__dirname, '../../packages/core/src/worklet/transfer/topic-auth.ts')
         },
         {
-          find: /^@altersend\/core$/,
+          find: /^@fylink\/core$/,
           replacement: resolve(__dirname, 'src/stubs/altersend-core.ts')
         },
         {
-          find: /^@altersend\/drive\/transport$/,
+          find: /^@fylink\/drive\/transport$/,
           replacement: resolve(__dirname, '../../packages/drive/src/transport.ts')
         },
         {
-          find: /^@altersend\/drive$/,
+          find: /^@fylink\/drive$/,
           replacement: resolve(__dirname, '../../packages/drive/src/index.ts')
         },
         {
-          find: /^@altersend\/components\/theme$/,
+          find: /^@fylink\/components\/theme$/,
           replacement: resolve(__dirname, '../../packages/components/src/theme/index.ts')
         },
         {
-          find: /^@altersend\/components\/icons$/,
+          find: /^@fylink\/components\/icons$/,
           replacement: resolve(__dirname, '../../packages/components/src/icons/index.ts')
         },
         {
-          find: /^@altersend\/components$/,
+          find: /^@fylink\/components$/,
           replacement: resolve(__dirname, '../../packages/components/src/index.ts')
         },
         {
-          find: /^@altersend\/domain$/,
+          find: /^@fylink\/domain$/,
           replacement: resolve(__dirname, '../../packages/domain/src/index.ts')
         },
         {
-          find: /^@altersend\/locales$/,
+          find: /^@fylink\/locales$/,
           replacement: resolve(__dirname, '../../packages/locales/src/index.ts')
         }
       ],
