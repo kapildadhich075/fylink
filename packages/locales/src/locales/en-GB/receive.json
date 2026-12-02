@@ -37,7 +37,7 @@
     },
     "searching": {
       "title": "Looking for the sender",
-      "description": "Make sure AlterSend is open on their device. This can take up to a minute.",
+      "description": "Make sure Fylink is open on their device. This can take up to a minute.",
       "label": "Searching"
     },
     "reaching": {
@@ -106,7 +106,7 @@
     "joinFailed": "Could not join the session.",
     "unreachable": "Couldn't reach the sender. Check the code and try again.",
     "unsupportedQrTitle": "Unsupported QR code",
-    "unsupportedQrHint": "Scan an AlterSend connection code.",
+    "unsupportedQrHint": "Scan an Fylink connection code.",
     "mobileJoinFailedTitle": "Couldn’t join session",
     "mobileJoinFailedHint": "Try scanning again or paste the code manually.",
     "cameraUnavailable": "Camera unavailable.",
@@ -115,8 +115,8 @@
     "didntArrive": "Didn't arrive",
     "transferIssue": "Transfer issue",
     "imageNoQrTitle": "No QR code found",
-    "imageNoQrHint": "Pick an image that shows an AlterSend QR code.",
-    "imageUnsupportedQrHint": "That image isn’t an AlterSend connection code.",
+    "imageNoQrHint": "Pick an image that shows an Fylink QR code.",
+    "imageUnsupportedQrHint": "That image isn’t an Fylink connection code.",
     "imageReadFailedTitle": "Couldn’t read that image"
   },
   "camera": {
@@ -125,10 +125,10 @@
     "accessNeededTitle": "Camera access needed",
     "accessNeededDescription": "Allow camera access to scan a sender’s connection QR code.",
     "scanTitle": "Scan QR code",
-    "scanDescription": "Center the sender’s QR code inside the frame. AlterSend will connect automatically.",
-    "desktopHint": "Point the sender’s QR code at the webcam — AlterSend connects automatically.",
+    "scanDescription": "Center the sender’s QR code inside the frame. Fylink will connect automatically.",
+    "desktopHint": "Point the sender’s QR code at the webcam — Fylink connects automatically.",
     "blockedTitle": "Camera access blocked",
-    "blockedHint": "Allow camera access for AlterSend in your system settings, then try again. You can also paste the code instead.",
+    "blockedHint": "Allow camera access for Fylink in your system settings, then try again. You can also paste the code instead.",
     "noneTitle": "No camera found",
     "noneHint": "Connect a webcam to scan, or paste the connection code instead.",
     "unavailableTitle": "Camera unavailable",
@@ -138,8 +138,8 @@
     "usePastedCode": "Use pasted code instead",
     "joiningDescription": "Joining the sender's session.",
     "scanImportTitle": "Scan or import QR",
-    "scanImportDescription": "Centre the sender’s QR in the frame, or import a saved image. AlterSend connects automatically.",
-    "desktopImportHint": "Centre the sender’s QR in the frame, or import a saved image. AlterSend connects automatically.",
+    "scanImportDescription": "Centre the sender’s QR in the frame, or import a saved image. Fylink connects automatically.",
+    "desktopImportHint": "Centre the sender’s QR in the frame, or import a saved image. Fylink connects automatically.",
     "enableImportDescription": "The camera is only needed to scan a QR. You can also import a saved image or paste the code manually."
   },
   "status": {
@@ -171,7 +171,7 @@
     "peerUnreachable": {
       "label": "Not found",
       "title": "Couldn't find the sender",
-      "description": "Check the code, and make sure AlterSend is open on their device."
+      "description": "Check the code, and make sure Fylink is open on their device."
     },
     "directBlocked": {
       "label": "Blocked",

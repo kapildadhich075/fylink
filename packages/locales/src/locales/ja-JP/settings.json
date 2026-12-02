@@ -14,17 +14,17 @@
   },
   "crashReports": {
     "label": "クラッシュレポート",
-    "description": "AlterSend 改善のため匿名のクラッシュデータを共有する"
+    "description": "Fylink 改善のため匿名のクラッシュデータを共有する"
   },
   "relay": {
     "mode": {
       "altersend": {
-        "label": "AlterSendリレー",
-        "caption": "直接接続できない場合、転送はAlterSendのリレーを経由します。ファイルはエンドツーエンドで暗号化されたままです。"
+        "label": "Fylinkリレー",
+        "caption": "直接接続できない場合、転送はFylinkのリレーを経由します。ファイルはエンドツーエンドで暗号化されたままです。"
       },
       "custom": {
         "label": "セルフホストリレー",
-        "caption": "AlterSendの代わりに自分のリレーサーバーを使用します。"
+        "caption": "Fylinkの代わりに自分のリレーサーバーを使用します。"
       },
       "off": {
         "label": "リレーなし",
@@ -44,7 +44,7 @@
           "caption": "リレーに接続できない場合、転送は待機します。"
         },
         "altersend": {
-          "label": "必要ならAlterSendのリレーを使う",
+          "label": "必要ならFylinkのリレーを使う",
           "caption": "リレーが停止しても転送は継続されます。"
         }
       },
@@ -62,11 +62,11 @@
     "x": "X",
     "discordHint": "コミュニティに参加",
     "github": "GitHub",
-    "sponsor": "AlterSendを支援する",
+    "sponsor": "Fylinkを支援する",
     "privacyPolicy": "プライバシーポリシー",
-    "privacyPolicyHint": "AlterSend のデータの扱い",
+    "privacyPolicyHint": "Fylink のデータの扱い",
     "terms": "利用規約",
-    "termsHint": "AlterSend の利用ルール",
+    "termsHint": "Fylink の利用ルール",
     "website": "Webサイト",
     "connection": "リレー"
   },
@@ -102,9 +102,9 @@
     "couldNotJoinHint": "招待コードがまだ有効か確認してください。",
     "couldNotJoinQrHint": "もう一方のデバイスでQRコードがまだ表示されているか確認してください。",
     "unsupportedQr": "サポートされていないQRコード",
-    "unsupportedQrHint": "AlterSendのペアリングコードをスキャンしてください。",
+    "unsupportedQrHint": "Fylinkのペアリングコードをスキャンしてください。",
     "noQrFound": "QRコードが見つかりません",
-    "noQrFoundHint": "AlterSendのペアリングコードが含まれる画像を選択してください。",
+    "noQrFoundHint": "Fylinkのペアリングコードが含まれる画像を選択してください。",
     "importFromImage": "画像から取り込む",
     "cameraAccessNeeded": "カメラへのアクセスが必要です",
     "cameraAccessText": "ペアリングQRコードをスキャンするためにカメラへのアクセスを許可してください。",
@@ -177,10 +177,10 @@
     "copied": "コピーしました",
     "copyFailed": "コードをコピーできませんでした。ログアウトする前に手動でコピーしてください。",
     "saveCode": "コードをファイルに保存",
-    "codeFileTitle": "AlterSend Pro",
+    "codeFileTitle": "Fylink Pro",
     "codeFileCode": "アカウントコード",
     "codeFileSaved": "保存済み",
-    "codeFileWarning": "このコードがサブスクリプションそのものです。どの端末でも AlterSend に入力すれば Pro を復元できます。当社は保存しておらず、再発行はできません。",
+    "codeFileWarning": "このコードがサブスクリプションそのものです。どの端末でも Fylink に入力すれば Pro を復元できます。当社は保存しておらず、再発行はできません。",
     "subscriptionRow": "サブスクリプション",
     "manageSubscription": "管理",
     "untilDate": "{{date}}まで",
@@ -218,6 +218,6 @@
   },
   "shareMenu": {
     "label": "共有メニュー",
-    "description": "macOS の共有メニューに AlterSend を追加します"
+    "description": "macOS の共有メニューに Fylink を追加します"
   }
 }

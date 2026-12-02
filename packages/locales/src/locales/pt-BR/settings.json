@@ -14,17 +14,17 @@
   },
   "crashReports": {
     "label": "Relatórios de falhas",
-    "description": "Compartilhe dados anônimos de falhas para ajudar a melhorar o AlterSend"
+    "description": "Compartilhe dados anônimos de falhas para ajudar a melhorar o Fylink"
   },
   "relay": {
     "mode": {
       "altersend": {
-        "label": "Retransmissor da AlterSend",
-        "caption": "Quando a conexão direta falha, a transferência passa pelo retransmissor da AlterSend. Os arquivos permanecem criptografados de ponta a ponta."
+        "label": "Retransmissor da Fylink",
+        "caption": "Quando a conexão direta falha, a transferência passa pelo retransmissor da Fylink. Os arquivos permanecem criptografados de ponta a ponta."
       },
       "custom": {
         "label": "Retransmissor auto-hospedado",
-        "caption": "Use o seu próprio servidor retransmissor em vez do da AlterSend."
+        "caption": "Use o seu próprio servidor retransmissor em vez do da Fylink."
       },
       "off": {
         "label": "Sem retransmissor",
@@ -44,7 +44,7 @@
           "caption": "Se o seu retransmissor estiver inacessível, a transferência aguarda."
         },
         "altersend": {
-          "label": "Usar o retransmissor da AlterSend se preciso",
+          "label": "Usar o retransmissor da Fylink se preciso",
           "caption": "As transferências continuam se o seu retransmissor cair."
         }
       },
@@ -62,11 +62,11 @@
     "x": "X",
     "discordHint": "Junte-se à comunidade",
     "github": "GitHub",
-    "sponsor": "Apoiar o AlterSend",
+    "sponsor": "Apoiar o Fylink",
     "privacyPolicy": "Política de privacidade",
-    "privacyPolicyHint": "Como o AlterSend trata seus dados",
+    "privacyPolicyHint": "Como o Fylink trata seus dados",
     "terms": "Termos de serviço",
-    "termsHint": "Regras para usar o AlterSend",
+    "termsHint": "Regras para usar o Fylink",
     "website": "Site",
     "connection": "Retransmissor"
   },
@@ -102,9 +102,9 @@
     "couldNotJoinHint": "Verifique se o código de convite ainda está ativo.",
     "couldNotJoinQrHint": "Verifique se o código QR ainda está aberto no outro dispositivo.",
     "unsupportedQr": "Código QR não suportado",
-    "unsupportedQrHint": "Escaneie um código de emparelhamento do AlterSend.",
+    "unsupportedQrHint": "Escaneie um código de emparelhamento do Fylink.",
     "noQrFound": "Nenhum código QR encontrado",
-    "noQrFoundHint": "Escolha uma imagem com um código de emparelhamento do AlterSend.",
+    "noQrFoundHint": "Escolha uma imagem com um código de emparelhamento do Fylink.",
     "importFromImage": "Importar da imagem",
     "cameraAccessNeeded": "Acesso à câmera necessário",
     "cameraAccessText": "Permita o acesso à câmera para escanear um código QR de emparelhamento.",
@@ -177,10 +177,10 @@
     "copied": "Copiado",
     "copyFailed": "Não foi possível copiar seu código: copie-o manualmente antes de sair.",
     "saveCode": "Salvar o código em um arquivo",
-    "codeFileTitle": "AlterSend Pro",
+    "codeFileTitle": "Fylink Pro",
     "codeFileCode": "Código da conta",
     "codeFileSaved": "Salvo",
-    "codeFileWarning": "Este código é a sua assinatura. Digite-o no AlterSend em qualquer dispositivo para restaurar o Pro. Nunca o armazenamos e não podemos recuperá-lo para você.",
+    "codeFileWarning": "Este código é a sua assinatura. Digite-o no Fylink em qualquer dispositivo para restaurar o Pro. Nunca o armazenamos e não podemos recuperá-lo para você.",
     "subscriptionRow": "Assinatura",
     "manageSubscription": "Gerenciar",
     "untilDate": "até {{date}}",
@@ -218,6 +218,6 @@
   },
   "shareMenu": {
     "label": "Menu Compartilhar",
-    "description": "Adicione o AlterSend ao menu Compartilhar do macOS"
+    "description": "Adicione o Fylink ao menu Compartilhar do macOS"
   }
 }

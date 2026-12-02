@@ -45,7 +45,7 @@ export default function AboutScreen() {
       <View style={styles.content}>
         <View style={styles.brand}>
           <Image source={brandLogo} style={styles.brandLogo} resizeMode='contain' />
-          <Text style={[styles.brandName, { color: c.colorTextPrimary }]}>AlterSend</Text>
+          <Text style={[styles.brandName, { color: c.colorTextPrimary }]}>Fylink</Text>
         </View>
 
         <View
@@ -81,7 +81,7 @@ export default function AboutScreen() {
         ))}
 
         <Text style={[styles.footer, { color: c.colorTextFaint }]}>
-          © {new Date().getFullYear()} AlterSend
+          Fylink
         </Text>
       </View>
     </Layout>

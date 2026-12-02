@@ -1,7 +1,7 @@
 {
   "app": {
-    "name": "AlterSend",
-    "welcome": "Te damos la bienvenida a AlterSend",
+    "name": "Fylink",
+    "welcome": "Te damos la bienvenida a Fylink",
     "loadingTagline": "Los archivos viajan directamente entre tus dispositivos.\nSin servidores, sin copias, sin intermediarios."
   },
   "actions": {
@@ -76,20 +76,20 @@
     "notNow": "Ahora no"
   },
   "whatsNew": {
-    "heading": "Novedades de AlterSend {{version}}",
+    "heading": "Novedades de Fylink {{version}}",
     "subtitle_one": "Una cosa que conviene saber.",
     "subtitle_other": "{{count}} cosas que conviene saber.",
     "rate": {
-      "title": "Ayuda a AlterSend a crecer",
-      "body": "AlterSend crece de boca en boca. Valorarlo lleva unos segundos y ayuda a otras personas a encontrarlo.",
-      "action": "Valorar AlterSend",
+      "title": "Ayuda a Fylink a crecer",
+      "body": "Fylink crece de boca en boca. Valorarlo lleva unos segundos y ayuda a otras personas a encontrarlo.",
+      "action": "Valorar Fylink",
       "feedback": "¿No te convence? Envía tus comentarios"
     },
     "releases": {
       "v2_1_0": {
         "support": {
-          "title": "Ayuda a mantener vivo AlterSend",
-          "description": "Mantener los relays cuesta dinero. Pro cubre ese coste y mantiene AlterSend gratis para todos los demás."
+          "title": "Ayuda a mantener vivo Fylink",
+          "description": "Mantener los relays cuesta dinero. Pro cubre ese coste y mantiene Fylink gratis para todos los demás."
         },
         "relayLimit": {
           "title": "Relay gratis hasta 1 GB",

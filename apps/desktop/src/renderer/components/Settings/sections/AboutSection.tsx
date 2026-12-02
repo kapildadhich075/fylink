@@ -12,7 +12,7 @@ import {
 import type { IconComponent } from '@altersend/components/icons'
 import { useTranslation } from '@altersend/locales'
 import { aboutLinkGroups, type AboutLinkKey } from '@altersend/domain'
-import logo from '../../../../../../../assets/logo.png'
+import logo from '../../../../../../../assets/fylink.svg'
 import { bridgeApi } from '../../../api/bridgeApi'
 import { SectionShell } from './SectionShell'
 
@@ -45,7 +45,7 @@ export function AboutSection({ version }: { version: string }) {
             isLast
             iconSize={36}
             icon={<img src={logo} alt='' aria-hidden className='h-9 w-9 rounded-md object-cover' />}
-            label='AlterSend'
+            label='Fylink'
             value={`v${version}`}
           />
         </MenuGroup>
@@ -70,7 +70,7 @@ export function AboutSection({ version }: { version: string }) {
       </div>
 
       <p className='m-0 mt-4 text-center text-[12px] text-text-muted'>
-        © {new Date().getFullYear()} AlterSend
+        Fylink
       </p>
     </SectionShell>
   )

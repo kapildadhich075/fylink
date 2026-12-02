@@ -47,7 +47,7 @@
   },
   "disconnected": {
     "title": "Der Absender hat die Verbindung getrennt",
-    "description": "AlterSend-Übertragungen sind Peer-to-Peer – beide Seiten müssen online sein. Bitte den Absender, die Übertragung erneut zu öffnen, und verbinde dich dann neu.",
+    "description": "Fylink-Übertragungen sind Peer-to-Peer – beide Seiten müssen online sein. Bitte den Absender, die Übertragung erneut zu öffnen, und verbinde dich dann neu.",
     "summary_complete": "Alle {{total}} Dateien wurden heruntergeladen, bevor die Verbindung abbrach.",
     "allReceived": "Alle Dateien empfangen",
     "completeTitle": "Übertragung abgeschlossen",
@@ -60,13 +60,13 @@
   },
   "sendBack": {
     "title": "Dateien zurücksenden?",
-    "description": "Hol dir die AlterSend-App, um Dateien beliebiger Größe zu senden – Ende-zu-Ende-verschlüsselt, ohne Konto.",
+    "description": "Hol dir die Fylink-App, um Dateien beliebiger Größe zu senden – Ende-zu-Ende-verschlüsselt, ohne Konto.",
     "maybeLater": "Vielleicht später"
   },
   "tooLarge": {
     "title": "Zu groß für den Browser",
     "description": "Manche Übertragungen empfängt man besser in der App.",
-    "body": "Öffne sie in der AlterSend-App, um sie zu empfangen – kein Konto nötig.",
+    "body": "Öffne sie in der Fylink-App, um sie zu empfangen – kein Konto nötig.",
     "openInApp": "In der App öffnen"
   }
 }

@@ -1,12 +1,12 @@
 {
   "ios": {
-    "CFBundleDisplayName": "AlterSend",
-    "NSCameraUsageDescription": "AlterSend は接続QRコードをスキャンするためにカメラを使用します。",
-    "NSLocalNetworkUsageDescription": "AlterSend は近くの端末を検出し、ファイルを直接転送するためにローカルネットワークを使用します。",
-    "NSPhotoLibraryUsageDescription": "AlterSend は別の端末へ送信する写真や動画を選ぶためフォトライブラリを読み取ります。",
-    "NSPhotoLibraryAddUsageDescription": "AlterSend は受信した画像や動画をフォトライブラリに保存します。"
+    "CFBundleDisplayName": "Fylink",
+    "NSCameraUsageDescription": "Fylink は接続QRコードをスキャンするためにカメラを使用します。",
+    "NSLocalNetworkUsageDescription": "Fylink は近くの端末を検出し、ファイルを直接転送するためにローカルネットワークを使用します。",
+    "NSPhotoLibraryUsageDescription": "Fylink は別の端末へ送信する写真や動画を選ぶためフォトライブラリを読み取ります。",
+    "NSPhotoLibraryAddUsageDescription": "Fylink は受信した画像や動画をフォトライブラリに保存します。"
   },
   "android": {
-    "app_name": "AlterSend"
+    "app_name": "Fylink"
   }
 }

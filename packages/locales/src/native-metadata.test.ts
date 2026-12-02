@@ -48,7 +48,7 @@ describe('native metadata localization', () => {
       }
       const permissions = RESOURCES[locale.code].native.permissions
 
-      expect(metadata.ios.CFBundleDisplayName, locale.code).toBe('AlterSend')
+      expect(metadata.ios.CFBundleDisplayName, locale.code).toBe('Fylink')
       expect(metadata.ios.NSCameraUsageDescription, locale.code).toBe(permissions.camera)
       expect(metadata.ios.NSLocalNetworkUsageDescription, locale.code).toBe(
         permissions.localNetwork
@@ -57,7 +57,7 @@ describe('native metadata localization', () => {
       expect(metadata.ios.NSPhotoLibraryAddUsageDescription, locale.code).toBe(
         permissions.photoSave
       )
-      expect(metadata.android.app_name, locale.code).toBe('AlterSend')
+      expect(metadata.android.app_name, locale.code).toBe('Fylink')
     }
   })
 
@@ -68,7 +68,7 @@ describe('native metadata localization', () => {
       expect(existsSync(file), locale.code).toBe(true)
 
       const content = readFileSync(file, 'utf8')
-      expect(content, locale.code).toContain('"CFBundleDisplayName" = "AlterSend";')
+      expect(content, locale.code).toContain('"CFBundleDisplayName" = "Fylink";')
       expect(content, locale.code).toContain(
         `"NSCameraUsageDescription" = "${RESOURCES[locale.code].native.permissions.camera}";`
       )

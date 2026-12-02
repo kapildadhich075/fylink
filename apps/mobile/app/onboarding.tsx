@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Button, SegmentedProgress, ThemeType, useTheme } from '@altersend/components'
+import { Button, SegmentedProgress, useTheme } from '@altersend/components'
 import { useSubscriptionStore } from '@altersend/domain'
 import { useTranslation } from '@altersend/locales'
 import { useRouter } from 'expo-router'
@@ -20,14 +20,13 @@ import { useAccountModel } from '@/src/account'
 import { ONBOARDING_ENTRY_PARAMS } from '@/src/account/onboardingEntry'
 import { markOnboardingCompleted } from '@/src/onboarding/onboardingStorage'
 import { requestNotificationPermission } from '@/src/lifecycle/notificationPermission'
-import logoOnLight from '../../../assets/altersend-logo-dark.png'
-import logoOnDark from '../../../assets/altersend-logo.png'
+import brandLogo from '@/assets/images/brand-logo.png'
 
 const STEP_COUNT = onboardingSteps.length - 1
 
 export default function OnboardingScreen() {
   const { t } = useTranslation(['common'])
-  const { theme, themeType } = useTheme()
+  const { theme } = useTheme()
   const router = useRouter()
   const insets = useSafeAreaInsets()
   const { width } = useWindowDimensions()
@@ -43,7 +42,6 @@ export default function OnboardingScreen() {
   const index = Math.round(progress)
   const isWelcome = index === 0
   const isLast = index === onboardingSteps.length - 1
-  const brandLogo = themeType === ThemeType.Light ? logoOnLight : logoOnDark
 
   const finish = () => {
     markOnboardingCompleted()
@@ -150,7 +148,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20
   },
   brandLogo: {
-    flex: 1,
+    width: 32,
     height: 32
   },
   progress: {

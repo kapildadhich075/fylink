@@ -7,9 +7,8 @@ import {
 } from '@altersend/components/icons'
 import { useTransferStore } from '@altersend/domain'
 import { useTranslation } from '@altersend/locales'
-import logoMarkOnLight from '../../../../../../assets/altersend-logo-dark.png'
-import logoMarkOnDark from '../../../../../../assets/altersend-logo.png'
-import { Button, ListItem, ThemeType, useTheme } from '@altersend/components'
+import logo from '../../../../../../assets/fylink.svg'
+import { Button, ListItem } from '@altersend/components'
 import { openSettingsPanel } from '../Settings'
 
 export type TransferTab = 'send' | 'receive'
@@ -26,9 +25,7 @@ export function Sidebar({
   onToggleCollapsed: () => void
 }) {
   const { t } = useTranslation(['common'])
-  const { themeType } = useTheme()
   const role = useTransferStore((s) => s.role)
-  const logoMark = themeType === ThemeType.Light ? logoMarkOnLight : logoMarkOnDark
   const toggleLabel = collapsed
     ? t('common:labels.expandSidebar')
     : t('common:labels.collapseSidebar')
@@ -47,7 +44,10 @@ export function Sidebar({
         }`}
       >
         {!collapsed && (
-          <img src={logoMark} alt='AlterSend' className='h-6 w-auto shrink-0 object-contain' />
+          <div className='flex items-center gap-2 font-semibold'>
+            <img src={logo} alt='' className='h-6 w-6 shrink-0' />
+            {t('common:app.name')}
+          </div>
         )}
         {collapsed ? (
           <ListItem

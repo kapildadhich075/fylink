@@ -101,6 +101,7 @@ let packagerConfig = {
   icon: path.join(__dirname, 'build/icon'),
   protocols: [{ name: appName, schemes: ['altersend'] }],
   extendInfo: {
+    CFBundleDisplayName: pkg.displayName,
     CFBundleDocumentTypes: [
       {
         CFBundleTypeName: 'All files',

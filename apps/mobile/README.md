@@ -1,4 +1,4 @@
-# AlterSend Mobile
+# Fylink Mobile
 
 React Native / Expo app for peer-to-peer file transfer on iOS and Android.
 

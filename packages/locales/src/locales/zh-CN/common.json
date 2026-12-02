@@ -1,7 +1,7 @@
 {
   "app": {
-    "name": "AlterSend",
-    "welcome": "欢迎使用 AlterSend",
+    "name": "Fylink",
+    "welcome": "欢迎使用 Fylink",
     "loadingTagline": "文件会在你的设备之间直接传输。\n没有服务器、没有副本、没有中间人。"
   },
   "actions": {
@@ -76,20 +76,20 @@
     "notNow": "以后再说"
   },
   "whatsNew": {
-    "heading": "AlterSend {{version}} 新增功能",
+    "heading": "Fylink {{version}} 新增功能",
     "subtitle_one": "有 1 件事值得了解。",
     "subtitle_other": "有 {{count}} 件事值得了解。",
     "rate": {
-      "title": "帮助 AlterSend 成长",
-      "body": "AlterSend 靠口碑传播。评分只需几秒钟，就能帮助更多人找到它。",
-      "action": "为 AlterSend 评分",
+      "title": "帮助 Fylink 成长",
+      "body": "Fylink 靠口碑传播。评分只需几秒钟，就能帮助更多人找到它。",
+      "action": "为 Fylink 评分",
       "feedback": "不满意？发送反馈"
     },
     "releases": {
       "v2_1_0": {
         "support": {
-          "title": "帮 AlterSend 活下去",
-          "description": "运行中继需要花钱。Pro 承担这笔费用，让其他人可以继续免费使用 AlterSend。"
+          "title": "帮 Fylink 活下去",
+          "description": "运行中继需要花钱。Pro 承担这笔费用，让其他人可以继续免费使用 Fylink。"
         },
         "relayLimit": {
           "title": "免费中继最高 1 GB",

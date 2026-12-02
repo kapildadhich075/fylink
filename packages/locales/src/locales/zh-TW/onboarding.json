@@ -6,11 +6,11 @@
     },
     "receive": {
       "title": "對方無需帳號",
-      "description": "分享代碼、QR 碼或連結。對方在 AlterSend 或瀏覽器中直接開啟。"
+      "description": "分享代碼、QR 碼或連結。對方在 Fylink 或瀏覽器中直接開啟。"
     },
     "private": {
       "title": "從你直接到對方",
-      "description": "中間不儲存任何內容，所以請保持 AlterSend 開啟直到完成。"
+      "description": "中間不儲存任何內容，所以請保持 Fylink 開啟直到完成。"
     },
     "network": {
       "title": "任何網路都能用",
@@ -24,6 +24,6 @@
     "relayTitle": "中繼要花錢",
     "relayBody": "直接傳輸依然免費。中繼伺服器的費用由我們承擔。",
     "supportTitle": "支持開發者",
-    "supportBody": "Pro 讓 AlterSend 保持獨立。無廣告，不販售資料。"
+    "supportBody": "Pro 讓 Fylink 保持獨立。無廣告，不販售資料。"
   }
 }

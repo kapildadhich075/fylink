@@ -6,11 +6,11 @@
     },
     "receive": {
       "title": "Non serve un account",
-      "description": "Condividi un codice, un QR o un link. Lo aprono in AlterSend o direttamente nel browser."
+      "description": "Condividi un codice, un QR o un link. Lo aprono in Fylink o direttamente nel browser."
     },
     "private": {
       "title": "Direttamente da te a loro",
-      "description": "Nulla viene salvato nel mezzo, quindi tieni AlterSend aperta fino alla fine."
+      "description": "Nulla viene salvato nel mezzo, quindi tieni Fylink aperta fino alla fine."
     },
     "network": {
       "title": "Funziona su qualsiasi rete",
@@ -24,6 +24,6 @@
     "relayTitle": "I relay costano",
     "relayBody": "I trasferimenti diretti restano gratuiti. I server relay li paghiamo noi.",
     "supportTitle": "Sostieni lo sviluppatore",
-    "supportBody": "Pro mantiene AlterSend indipendente. Niente pubblicità, nessuna vendita di dati."
+    "supportBody": "Pro mantiene Fylink indipendente. Niente pubblicità, nessuna vendita di dati."
   }
 }

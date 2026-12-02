@@ -37,6 +37,8 @@ function isPlaceholderOnly(value: string): boolean {
 const identicalValueAllowList = new Set([
   'AlterSend',
   'AlterSend Pro',
+  'Fylink',
+  'Fylink Pro',
   'Pro',
   'Upgrade',
   'Discord',

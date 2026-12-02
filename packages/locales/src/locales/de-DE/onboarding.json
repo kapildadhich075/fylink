@@ -6,11 +6,11 @@
     },
     "receive": {
       "title": "Sie brauchen kein Konto",
-      "description": "Teile einen Code, QR-Code oder Link. Sie öffnen ihn in AlterSend oder direkt im Browser."
+      "description": "Teile einen Code, QR-Code oder Link. Sie öffnen ihn in Fylink oder direkt im Browser."
     },
     "private": {
       "title": "Direkt von dir zu ihnen",
-      "description": "Dazwischen wird nichts gespeichert, also lass AlterSend offen, bis alles fertig ist."
+      "description": "Dazwischen wird nichts gespeichert, also lass Fylink offen, bis alles fertig ist."
     },
     "network": {
       "title": "Funktioniert in jedem Netzwerk",
@@ -24,6 +24,6 @@
     "relayTitle": "Relays kosten Geld",
     "relayBody": "Direkte Übertragungen bleiben kostenlos. Die Relay-Server zahlen wir.",
     "supportTitle": "Unterstütze den Entwickler",
-    "supportBody": "Pro hält AlterSend unabhängig. Keine Werbung, kein Datenverkauf."
+    "supportBody": "Pro hält Fylink unabhängig. Keine Werbung, kein Datenverkauf."
   }
 }

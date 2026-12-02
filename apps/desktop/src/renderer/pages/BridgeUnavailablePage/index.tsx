@@ -1,5 +1,5 @@
 import { useTranslation } from '@altersend/locales'
-import logo from '../../../../../../assets/logo.png'
+import logo from '../../../../../../assets/fylink.svg'
 
 export default function BridgeUnavailablePage() {
   const { t } = useTranslation(['errors', 'common'])
@@ -28,10 +28,10 @@ export default function BridgeUnavailablePage() {
           <div className='flex min-w-0 items-center gap-2'>
             <img
               src={logo}
-              alt='AlterSend'
+              alt='Fylink'
               className='h-3.5 w-3.5 shrink-0 object-contain opacity-85'
             />
-            <span className='truncate font-medium text-text-secondary'>AlterSend</span>
+            <span className='truncate font-medium text-text-secondary'>Fylink</span>
           </div>
           <div className='flex min-w-0 items-center justify-center gap-2 text-text-secondary'>
             <div className='h-1.5 w-1.5 shrink-0 rounded-full bg-danger' />

@@ -1,6 +1,7 @@
 {
   "name": "@altersend/desktop",
   "productName": "AlterSend",
+  "displayName": "Fylink",
   "version": "2.1.0",
   "upgrade": "pear://w5u4xqsncqyfhb1owdqogr3mpg6b5tcdzn65pk88ispgew5jegso",
   "description": "Peer-to-peer file transfer. No servers, no accounts.",

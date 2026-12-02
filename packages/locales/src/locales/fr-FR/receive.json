@@ -37,7 +37,7 @@
     },
     "searching": {
       "title": "Recherche de l’expéditeur",
-      "description": "Vérifiez qu’AlterSend est ouvert sur son appareil. Cela peut prendre jusqu’à une minute.",
+      "description": "Vérifiez qu’Fylink est ouvert sur son appareil. Cela peut prendre jusqu’à une minute.",
       "label": "Recherche"
     },
     "reaching": {
@@ -47,7 +47,7 @@
     },
     "relaying": {
       "title": "Connexion via le relais",
-      "description": "Vos réseaux bloquent la connexion directe, AlterSend passe donc par son relais. Les fichiers restent chiffrés de bout en bout.",
+      "description": "Vos réseaux bloquent la connexion directe, Fylink passe donc par son relais. Les fichiers restent chiffrés de bout en bout.",
       "label": "Via le relais"
     },
     "relayOff": {
@@ -106,7 +106,7 @@
     "joinFailed": "Impossible de rejoindre la session.",
     "unreachable": "Impossible de joindre l’expéditeur. Vérifiez le code et réessayez.",
     "unsupportedQrTitle": "Code QR non pris en charge",
-    "unsupportedQrHint": "Scannez un code de connexion AlterSend.",
+    "unsupportedQrHint": "Scannez un code de connexion Fylink.",
     "mobileJoinFailedTitle": "Impossible de rejoindre la session",
     "mobileJoinFailedHint": "Essayez de scanner à nouveau ou collez le code manuellement.",
     "cameraUnavailable": "Caméra indisponible.",
@@ -115,8 +115,8 @@
     "didntArrive": "N’est pas arrivé",
     "transferIssue": "Problème de transfert",
     "imageNoQrTitle": "Aucun code QR trouvé",
-    "imageNoQrHint": "Choisissez une image contenant un code QR AlterSend.",
-    "imageUnsupportedQrHint": "Cette image n’est pas un code de connexion AlterSend.",
+    "imageNoQrHint": "Choisissez une image contenant un code QR Fylink.",
+    "imageUnsupportedQrHint": "Cette image n’est pas un code de connexion Fylink.",
     "imageReadFailedTitle": "Impossible de lire cette image"
   },
   "camera": {
@@ -125,10 +125,10 @@
     "accessNeededTitle": "Accès à la caméra nécessaire",
     "accessNeededDescription": "Autoriser l’accès à la caméra pour scanner le code de connexion QR d’un expéditeur.",
     "scanTitle": "Scanner le code QR",
-    "scanDescription": "Centrez le code QR de l’expéditeur à l’intérieur du cadre. AlterSend se connectera automatiquement.",
-    "desktopHint": "Pointez le code QR de l’expéditeur vers la webcam : AlterSend se connecte automatiquement.",
+    "scanDescription": "Centrez le code QR de l’expéditeur à l’intérieur du cadre. Fylink se connectera automatiquement.",
+    "desktopHint": "Pointez le code QR de l’expéditeur vers la webcam : Fylink se connecte automatiquement.",
     "blockedTitle": "Accès à la caméra bloqué",
-    "blockedHint": "Autorisez l’accès à la caméra pour AlterSend dans les paramètres de votre système, puis réessayez. Vous pouvez également coller le code à la place.",
+    "blockedHint": "Autorisez l’accès à la caméra pour Fylink dans les paramètres de votre système, puis réessayez. Vous pouvez également coller le code à la place.",
     "noneTitle": "Aucune caméra trouvée",
     "noneHint": "Connectez une webcam pour scanner ou collez plutôt le code de connexion.",
     "unavailableTitle": "Caméra indisponible",
@@ -138,8 +138,8 @@
     "usePastedCode": "Utiliser plutôt le code collé",
     "joiningDescription": "Connexion à la session de l’expéditeur.",
     "scanImportTitle": "Scanner ou importer le QR",
-    "scanImportDescription": "Centrez le QR de l’expéditeur dans le cadre, ou importez une image enregistrée. AlterSend se connecte automatiquement.",
-    "desktopImportHint": "Centrez le QR de l’expéditeur dans le cadre, ou importez une image enregistrée. AlterSend se connecte automatiquement.",
+    "scanImportDescription": "Centrez le QR de l’expéditeur dans le cadre, ou importez une image enregistrée. Fylink se connecte automatiquement.",
+    "desktopImportHint": "Centrez le QR de l’expéditeur dans le cadre, ou importez une image enregistrée. Fylink se connecte automatiquement.",
     "enableImportDescription": "L’appareil photo sert uniquement à scanner un QR. Vous pouvez aussi importer une image enregistrée ou coller le code manuellement."
   },
   "status": {
@@ -171,7 +171,7 @@
     "peerUnreachable": {
       "label": "Introuvable",
       "title": "Expéditeur introuvable",
-      "description": "Vérifiez le code et assurez-vous qu’AlterSend est ouvert sur son appareil."
+      "description": "Vérifiez le code et assurez-vous qu’Fylink est ouvert sur son appareil."
     },
     "directBlocked": {
       "label": "Bloquée",

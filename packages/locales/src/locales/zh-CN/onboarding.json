@@ -6,11 +6,11 @@
     },
     "receive": {
       "title": "对方无需账号",
-      "description": "分享代码、二维码或链接。对方在 AlterSend 或浏览器中直接打开。"
+      "description": "分享代码、二维码或链接。对方在 Fylink 或浏览器中直接打开。"
     },
     "private": {
       "title": "从你直接到对方",
-      "description": "中间不存储任何内容，所以请保持 AlterSend 打开直到完成。"
+      "description": "中间不存储任何内容，所以请保持 Fylink 打开直到完成。"
     },
     "network": {
       "title": "任何网络都能用",
@@ -24,6 +24,6 @@
     "relayTitle": "中继要花钱",
     "relayBody": "直接传输依然免费。中继服务器的费用由我们承担。",
     "supportTitle": "支持开发者",
-    "supportBody": "Pro 让 AlterSend 保持独立。无广告，不出售数据。"
+    "supportBody": "Pro 让 Fylink 保持独立。无广告，不出售数据。"
   }
 }

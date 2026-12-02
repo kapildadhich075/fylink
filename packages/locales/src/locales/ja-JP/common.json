@@ -1,7 +1,7 @@
 {
   "app": {
-    "name": "AlterSend",
-    "welcome": "AlterSend へようこそ",
+    "name": "Fylink",
+    "welcome": "Fylink へようこそ",
     "loadingTagline": "ファイルは端末間で直接転送されます。\nサーバーもコピーも仲介もありません。"
   },
   "actions": {
@@ -76,20 +76,20 @@
     "notNow": "後で"
   },
   "whatsNew": {
-    "heading": "AlterSend {{version}} の新機能",
+    "heading": "Fylink {{version}} の新機能",
     "subtitle_one": "知っておきたいことが 1 つ。",
     "subtitle_other": "知っておきたいことが {{count}} つ。",
     "rate": {
-      "title": "AlterSend を応援してください",
-      "body": "AlterSend は口コミで広がっています。評価は数秒で済み、ほかの人がこのアプリを見つける助けになります。",
-      "action": "AlterSend を評価",
+      "title": "Fylink を応援してください",
+      "body": "Fylink は口コミで広がっています。評価は数秒で済み、ほかの人がこのアプリを見つける助けになります。",
+      "action": "Fylink を評価",
       "feedback": "ご不満がありますか？フィードバックを送信"
     },
     "releases": {
       "v2_1_0": {
         "support": {
-          "title": "AlterSend の存続にご協力を",
-          "description": "リレーの運用には費用がかかります。Pro がその費用をまかない、ほかの人は AlterSend を無料で使い続けられます。"
+          "title": "Fylink の存続にご協力を",
+          "description": "リレーの運用には費用がかかります。Pro がその費用をまかない、ほかの人は Fylink を無料で使い続けられます。"
         },
         "relayLimit": {
           "title": "リレーは 1 GB まで無料",

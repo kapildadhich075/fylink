@@ -14,7 +14,7 @@
   },
   "crashReports": {
     "label": "Crash reports",
-    "description": "Share anonymous crash data to help improve AlterSend"
+    "description": "Share anonymous crash data to help improve Fylink"
   },
   "relay": {
     "mode": {
@@ -24,7 +24,7 @@
       },
       "custom": {
         "label": "Self-hosted relay",
-        "caption": "Use your own relay server instead of AlterSend's."
+        "caption": "Use your own relay server instead of Fylink's."
       },
       "off": {
         "label": "No relay",
@@ -78,11 +78,11 @@
     "x": "X",
     "discordHint": "Join the community",
     "github": "GitHub",
-    "sponsor": "Support AlterSend",
+    "sponsor": "Support Fylink",
     "privacyPolicy": "Privacy policy",
-    "privacyPolicyHint": "How AlterSend handles your data",
+    "privacyPolicyHint": "How Fylink handles your data",
     "terms": "Terms of service",
-    "termsHint": "Rules for using AlterSend",
+    "termsHint": "Rules for using Fylink",
     "website": "Website",
     "connection": "Relay"
   },
@@ -118,9 +118,9 @@
     "couldNotJoinHint": "Make sure the invite code is still active.",
     "couldNotJoinQrHint": "Make sure the QR code is still open on the other device.",
     "unsupportedQr": "Unsupported QR code",
-    "unsupportedQrHint": "Scan an AlterSend pairing code.",
+    "unsupportedQrHint": "Scan an Fylink pairing code.",
     "noQrFound": "No QR code found",
-    "noQrFoundHint": "Choose an image with an AlterSend pairing code.",
+    "noQrFoundHint": "Choose an image with an Fylink pairing code.",
     "importFromImage": "Import From Image",
     "cameraAccessNeeded": "Camera access needed",
     "cameraAccessText": "Allow camera access to scan a pairing QR code.",
@@ -177,10 +177,10 @@
     "copied": "Copied",
     "copyFailed": "Couldn't copy your code — copy it manually before logging out.",
     "saveCode": "Save code to a file",
-    "codeFileTitle": "AlterSend Pro",
+    "codeFileTitle": "Fylink Pro",
     "codeFileCode": "Account code",
     "codeFileSaved": "Saved",
-    "codeFileWarning": "This code is your subscription. Enter it in AlterSend on any device to restore Pro. We never stored it and cannot recover it for you.",
+    "codeFileWarning": "This code is your subscription. Enter it in Fylink on any device to restore Pro. We never stored it and cannot recover it for you.",
     "subscriptionRow": "Subscription",
     "manageSubscription": "Manage",
     "untilDate": "until {{date}}",
@@ -218,6 +218,6 @@
   },
   "shareMenu": {
     "label": "Share menu",
-    "description": "Add AlterSend to the macOS Share menu"
+    "description": "Add Fylink to the macOS Share menu"
   }
 }

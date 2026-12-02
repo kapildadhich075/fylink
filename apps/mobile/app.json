@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "AlterSend",
+    "name": "Fylink",
     "slug": "altersend",
     "version": "2.1.0",
     "newArchEnabled": true,
@@ -17,7 +17,7 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.altersend.mobile",
       "infoPlist": {
-        "NSLocalNetworkUsageDescription": "AlterSend uses your local network to discover nearby devices for peer-to-peer file transfer.",
+        "NSLocalNetworkUsageDescription": "Fylink uses your local network to discover nearby devices for peer-to-peer file transfer.",
         "NSBonjourServices": ["_altersend._udp", "_altersend._tcp"],
         "UIFileSharingEnabled": true,
         "LSSupportsOpeningDocumentsInPlace": true,
@@ -131,7 +131,7 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "AlterSend uses your camera to scan connection QR codes.",
+          "cameraPermission": "Fylink uses your camera to scan connection QR codes.",
           "microphonePermission": false,
           "recordAudioAndroid": false,
           "barcodeScannerEnabled": true

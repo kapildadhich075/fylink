@@ -1,20 +1,20 @@
 {
   "crash": {
     "title": "Quelque chose s’est mal passé",
-    "desktopDescription": "AlterSend a rencontré une erreur inattendue et doit redémarrer. Le service de transfert peut être instable, un redémarrage est donc l’option la plus sûre.",
-    "mobileDescription": "AlterSend a rencontré une erreur inattendue. Réessayez ou fermez et rouvrez l’application si le problème persiste.",
-    "restartAlterSend": "Redémarrez AlterSend",
+    "desktopDescription": "Fylink a rencontré une erreur inattendue et doit redémarrer. Le service de transfert peut être instable, un redémarrage est donc l’option la plus sûre.",
+    "mobileDescription": "Fylink a rencontré une erreur inattendue. Réessayez ou fermez et rouvrez l’application si le problème persiste.",
+    "restartAlterSend": "Redémarrez Fylink",
     "tryAgain": "Réessayez"
   },
   "bridgeUnavailable": {
     "title": "Connexion de bureau indisponible",
-    "description": "Cette fenêtre n’est pas connectée à l’application de bureau. Redémarrez AlterSend depuis l’application de bureau.",
+    "description": "Cette fenêtre n’est pas connectée à l’application de bureau. Redémarrez Fylink depuis l’application de bureau.",
     "status": "Connexion de bureau indisponible"
   },
   "transfer": {
     "invalidTopic": "Le code de connexion est invalide.",
     "joinFailed": "Impossible de rejoindre la session.",
-    "peerUnreachable": "Expéditeur introuvable. Vérifiez le code et assurez-vous qu’AlterSend est ouvert sur son appareil.",
+    "peerUnreachable": "Expéditeur introuvable. Vérifiez le code et assurez-vous qu’Fylink est ouvert sur son appareil.",
     "relayBusy": "Connexion impossible. La connexion directe n’a pas fonctionné et le relais est saturé. Essayez un autre réseau sur l’un des appareils.",
     "relayBusyFree": "Connexion impossible. La connexion directe n’a pas fonctionné et le relais est saturé. Essayez un autre réseau sur l’un des appareils, ou passez à Pro.",
     "directBlocked": "Expéditeur trouvé, mais vos réseaux ont bloqué la connexion. Désactiver un VPN ou changer de réseau, par exemple pour les données mobiles, aide généralement.",

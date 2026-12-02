@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=AlterSend
+Name=Fylink
 Comment=Peer-to-peer file transfer
 Exec=altersend %U
 Icon=com.altersend.AlterSend

@@ -37,7 +37,7 @@
     },
     "searching": {
       "title": "Absender wird gesucht",
-      "description": "Stellen Sie sicher, dass AlterSend auf dem anderen Gerät geöffnet ist. Das kann bis zu einer Minute dauern.",
+      "description": "Stellen Sie sicher, dass Fylink auf dem anderen Gerät geöffnet ist. Das kann bis zu einer Minute dauern.",
       "label": "Suche läuft"
     },
     "reaching": {
@@ -106,7 +106,7 @@
     "joinFailed": "Der Sitzung konnte nicht beigetreten werden.",
     "unreachable": "Der Absender konnte nicht erreicht werden. Überprüfen Sie den Code und versuchen Sie es erneut.",
     "unsupportedQrTitle": "Nicht unterstützter QR-Code",
-    "unsupportedQrHint": "Scannen Sie einen AlterSend-Verbindungscode.",
+    "unsupportedQrHint": "Scannen Sie einen Fylink-Verbindungscode.",
     "mobileJoinFailedTitle": "Der Sitzung konnte nicht beigetreten werden",
     "mobileJoinFailedHint": "Versuchen Sie erneut zu scannen oder fügen Sie den Code manuell ein.",
     "cameraUnavailable": "Kamera nicht verfügbar.",
@@ -115,8 +115,8 @@
     "didntArrive": "Nicht angekommen",
     "transferIssue": "Übertragungsproblem",
     "imageNoQrTitle": "Kein QR-Code gefunden",
-    "imageNoQrHint": "Wähle ein Bild aus, das einen AlterSend-QR-Code zeigt.",
-    "imageUnsupportedQrHint": "Dieses Bild ist kein AlterSend-Verbindungscode.",
+    "imageNoQrHint": "Wähle ein Bild aus, das einen Fylink-QR-Code zeigt.",
+    "imageUnsupportedQrHint": "Dieses Bild ist kein Fylink-Verbindungscode.",
     "imageReadFailedTitle": "Dieses Bild konnte nicht gelesen werden"
   },
   "camera": {
@@ -125,10 +125,10 @@
     "accessNeededTitle": "Kamerazugriff erforderlich",
     "accessNeededDescription": "Erlauben Sie der Kamera den Zugriff, um den QR-Verbindungscode eines Absenders zu scannen.",
     "scanTitle": "Scannen Sie den QR-Code",
-    "scanDescription": "Zentrieren Sie den QR-Code des Absenders innerhalb des Rahmens. AlterSend stellt automatisch eine Verbindung her.",
-    "desktopHint": "Richten Sie den QR-Code des Absenders auf die Webcam – AlterSend stellt automatisch eine Verbindung her.",
+    "scanDescription": "Zentrieren Sie den QR-Code des Absenders innerhalb des Rahmens. Fylink stellt automatisch eine Verbindung her.",
+    "desktopHint": "Richten Sie den QR-Code des Absenders auf die Webcam – Fylink stellt automatisch eine Verbindung her.",
     "blockedTitle": "Kamerazugriff blockiert",
-    "blockedHint": "Erlauben Sie in Ihren Systemeinstellungen den Kamerazugriff für AlterSend und versuchen Sie es dann erneut. Sie können stattdessen auch den Code einfügen.",
+    "blockedHint": "Erlauben Sie in Ihren Systemeinstellungen den Kamerazugriff für Fylink und versuchen Sie es dann erneut. Sie können stattdessen auch den Code einfügen.",
     "noneTitle": "Keine Kamera gefunden",
     "noneHint": "Schließen Sie zum Scannen eine Webcam an oder fügen Sie stattdessen den Verbindungscode ein.",
     "unavailableTitle": "Kamera nicht verfügbar",
@@ -138,8 +138,8 @@
     "usePastedCode": "Stattdessen eingefügten Code verwenden",
     "joiningDescription": "Tritt der Sitzung des Senders bei.",
     "scanImportTitle": "QR scannen oder importieren",
-    "scanImportDescription": "Richte den QR-Code des Senders im Rahmen aus oder importiere ein gespeichertes Bild. AlterSend verbindet automatisch.",
-    "desktopImportHint": "Richte den QR-Code des Senders im Rahmen aus oder importiere ein gespeichertes Bild. AlterSend verbindet automatisch.",
+    "scanImportDescription": "Richte den QR-Code des Senders im Rahmen aus oder importiere ein gespeichertes Bild. Fylink verbindet automatisch.",
+    "desktopImportHint": "Richte den QR-Code des Senders im Rahmen aus oder importiere ein gespeichertes Bild. Fylink verbindet automatisch.",
     "enableImportDescription": "Die Kamera wird nur zum Scannen eines QR-Codes benötigt. Du kannst auch ein gespeichertes Bild importieren oder den Code manuell einfügen."
   },
   "status": {
@@ -171,7 +171,7 @@
     "peerUnreachable": {
       "label": "Nicht gefunden",
       "title": "Absender nicht gefunden",
-      "description": "Prüfen Sie den Code und stellen Sie sicher, dass AlterSend auf dem anderen Gerät geöffnet ist."
+      "description": "Prüfen Sie den Code und stellen Sie sicher, dass Fylink auf dem anderen Gerät geöffnet ist."
     },
     "directBlocked": {
       "label": "Blockiert",

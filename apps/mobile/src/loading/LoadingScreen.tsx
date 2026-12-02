@@ -30,7 +30,7 @@ export function LoadingScreen({ progress = 0 }: LoadingScreenProps) {
       <View style={styles.header}>
         <Image source={brandLogo} style={styles.brandLogo} resizeMode='contain' />
         <Text style={[styles.brandWordmark, { color: theme.colors.colorTextPrimary }]}>
-          AlterSend
+          Fylink
         </Text>
       </View>
 

@@ -37,7 +37,7 @@
     },
     "searching": {
       "title": "Procurando o remetente",
-      "description": "Verifique se o AlterSend está aberto no dispositivo da outra pessoa. Isso pode levar até um minuto.",
+      "description": "Verifique se o Fylink está aberto no dispositivo da outra pessoa. Isso pode levar até um minuto.",
       "label": "Procurando"
     },
     "reaching": {
@@ -47,7 +47,7 @@
     },
     "relaying": {
       "title": "Conectando pelo retransmissor",
-      "description": "Suas redes bloqueiam a conexão direta, então o AlterSend está usando o retransmissor. Os arquivos continuam criptografados de ponta a ponta.",
+      "description": "Suas redes bloqueiam a conexão direta, então o Fylink está usando o retransmissor. Os arquivos continuam criptografados de ponta a ponta.",
       "label": "Pelo retransmissor"
     },
     "relayOff": {
@@ -106,7 +106,7 @@
     "joinFailed": "Não foi possível ingressar na sessão.",
     "unreachable": "Não foi possível entrar em contato com o remetente. Verifique o código e tente novamente.",
     "unsupportedQrTitle": "Código QR incompatível",
-    "unsupportedQrHint": "Escaneie um código de conexão do AlterSend.",
+    "unsupportedQrHint": "Escaneie um código de conexão do Fylink.",
     "mobileJoinFailedTitle": "Não foi possível entrar na sessão",
     "mobileJoinFailedHint": "Tente escanear novamente ou cole o código manualmente.",
     "cameraUnavailable": "Câmera indisponível.",
@@ -115,8 +115,8 @@
     "didntArrive": "Não chegou",
     "transferIssue": "Problema de transferência",
     "imageNoQrTitle": "Nenhum QR code encontrado",
-    "imageNoQrHint": "Escolha uma imagem que mostre um QR code do AlterSend.",
-    "imageUnsupportedQrHint": "Essa imagem não é um código de conexão do AlterSend.",
+    "imageNoQrHint": "Escolha uma imagem que mostre um QR code do Fylink.",
+    "imageUnsupportedQrHint": "Essa imagem não é um código de conexão do Fylink.",
     "imageReadFailedTitle": "Não foi possível ler essa imagem"
   },
   "camera": {
@@ -125,10 +125,10 @@
     "accessNeededTitle": "Acesso à câmera necessário",
     "accessNeededDescription": "Permita o acesso à câmera para escanear o código QR de conexão de um remetente.",
     "scanTitle": "Escanear código QR",
-    "scanDescription": "Centralize o código QR do remetente dentro do quadro. O AlterSend se conectará automaticamente.",
-    "desktopHint": "Aponte o código QR do remetente para a webcam – o AlterSend se conecta automaticamente.",
+    "scanDescription": "Centralize o código QR do remetente dentro do quadro. O Fylink se conectará automaticamente.",
+    "desktopHint": "Aponte o código QR do remetente para a webcam – o Fylink se conecta automaticamente.",
     "blockedTitle": "Acesso à câmera bloqueado",
-    "blockedHint": "Permita o acesso à câmera para o AlterSend nas configurações do sistema e tente novamente. Você também pode colar o código.",
+    "blockedHint": "Permita o acesso à câmera para o Fylink nas configurações do sistema e tente novamente. Você também pode colar o código.",
     "noneTitle": "Nenhuma câmera encontrada",
     "noneHint": "Conecte uma webcam para escanear ou cole o código de conexão.",
     "unavailableTitle": "Câmera indisponível",
@@ -138,8 +138,8 @@
     "usePastedCode": "Usar o código colado",
     "joiningDescription": "Entrando na sessão do remetente.",
     "scanImportTitle": "Escanear ou importar QR",
-    "scanImportDescription": "Centralize o QR do remetente no quadro ou importe uma imagem salva. O AlterSend conecta automaticamente.",
-    "desktopImportHint": "Centralize o QR do remetente no quadro ou importe uma imagem salva. O AlterSend conecta automaticamente.",
+    "scanImportDescription": "Centralize o QR do remetente no quadro ou importe uma imagem salva. O Fylink conecta automaticamente.",
+    "desktopImportHint": "Centralize o QR do remetente no quadro ou importe uma imagem salva. O Fylink conecta automaticamente.",
     "enableImportDescription": "A câmera só é necessária para escanear um QR. Você também pode importar uma imagem salva ou colar o código manualmente."
   },
   "status": {
@@ -171,7 +171,7 @@
     "peerUnreachable": {
       "label": "Não encontrado",
       "title": "Remetente não encontrado",
-      "description": "Verifique o código e se o AlterSend está aberto no dispositivo da outra pessoa."
+      "description": "Verifique o código e se o Fylink está aberto no dispositivo da outra pessoa."
     },
     "directBlocked": {
       "label": "Bloqueada",

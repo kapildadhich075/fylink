@@ -47,7 +47,7 @@
   },
   "disconnected": {
     "title": "The sender disconnected",
-    "description": "AlterSend transfers are peer-to-peer, so the connection needs both sides online. Ask the sender to reopen the transfer, then reconnect.",
+    "description": "Fylink transfers are peer-to-peer, so the connection needs both sides online. Ask the sender to reopen the transfer, then reconnect.",
     "summary_complete": "All {{total}} files were downloaded before the link dropped.",
     "allReceived": "All files received",
     "completeTitle": "Transfer complete",
@@ -60,13 +60,13 @@
   },
   "sendBack": {
     "title": "Want to send files back?",
-    "description": "Get the AlterSend app to send files of any size — end-to-end encrypted, no account needed.",
+    "description": "Get the Fylink app to send files of any size — end-to-end encrypted, no account needed.",
     "maybeLater": "Maybe later"
   },
   "tooLarge": {
     "title": "Too big for the browser",
     "description": "Some transfers are better received in the app.",
-    "body": "Open it in the AlterSend app to receive it — no account needed.",
+    "body": "Open it in the Fylink app to receive it — no account needed.",
     "openInApp": "Open in the app"
   }
 }

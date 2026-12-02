@@ -1,5 +1,5 @@
 import { useTranslation } from '@altersend/locales'
-import logo from '../../../../../../assets/logo.png'
+import logo from '../../../../../../assets/fylink.svg'
 import loadingSvg from '../../../../../../assets/loading.svg'
 
 interface LoadingPageProps {
@@ -17,9 +17,9 @@ export default function LoadingPage({ progress = 0 }: LoadingPageProps) {
 
       <div className='mt-3 flex shrink-0 items-center px-6'>
         <div className='flex items-center gap-2.5'>
-          <img src={logo} alt='AlterSend' className='h-7 w-7 object-contain' />
+          <img src={logo} alt='Fylink' className='h-7 w-7 object-contain' />
           <span className='text-[20px] font-bold tracking-[-0.02em] text-text-primary'>
-            AlterSend
+            Fylink
           </span>
         </div>
       </div>

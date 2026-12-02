@@ -25,6 +25,7 @@
     "target": ["AppImage"],
     "artifactName": "${productName}-${arch}.${ext}",
     "category": "Network;FileTransfer",
+    "desktop": { "entry": { "Name": "Fylink" } },
     "mimeTypes": ["application/octet-stream", "inode/directory", "x-scheme-handler/altersend"]
   },
   "toolsets": {

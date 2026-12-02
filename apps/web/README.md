@@ -1,4 +1,4 @@
-# AlterSend Web
+# Fylink Web
 
 Browser-based, **receive-only** file receiver. Open a share link
 (`https://app.altersend.com/r#<code>`) and download the files straight from the

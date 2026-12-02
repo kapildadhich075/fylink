@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Fylink">
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="#141F37"/>
+  <path d="M33 91V38h40M33 62h31" fill="none" stroke="#F1F6FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 87h20a15 15 0 0 0 0-30h-7" fill="none" stroke="#56E9C0" stroke-width="10" stroke-linecap="round"/>
+</svg>

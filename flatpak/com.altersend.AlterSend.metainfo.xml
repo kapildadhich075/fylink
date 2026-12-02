@@ -5,7 +5,7 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>Apache-2.0</project_license>
 
-  <name>AlterSend</name>
+  <name>Fylink</name>
 
   <summary>Peer-to-peer file transfer</summary>
 
@@ -24,7 +24,7 @@
 
   <description>
     <p>
-      AlterSend is a free, open-source app for sending files directly between your devices — no cloud, no uploads, no size limits. Files transfer peer-to-peer and are end-to-end encrypted; nothing is ever stored on a server.
+      Fylink is a free, open-source app for sending files directly between your devices — no cloud, no uploads, no size limits. Files transfer peer-to-peer and are end-to-end encrypted; nothing is ever stored on a server.
     </p>
     <p>
       Why use cloud storage when you can send files directly — instantly, privately, with no upload costs and no limits?
@@ -40,11 +40,11 @@
   <screenshots>
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/denislupookov/altersend/main/assets/desktop-example.png</image>
-      <caption>AlterSend desktop interface</caption>
+      <caption>Desktop transfer interface</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/denislupookov/altersend/main/assets/mobile-example.png</image>
-      <caption>AlterSend mobile interface</caption>
+      <caption>Mobile transfer interface</caption>
     </screenshot>
   </screenshots>
 
