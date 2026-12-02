@@ -1,6 +1,6 @@
-import { Tabs, TabsList, TabsTrigger } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
-import { BILLING_PLANS, planComparisonRows, planLabel, type BillingPlan } from '@altersend/domain'
+import { Tabs, TabsList, TabsTrigger } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
+import { BILLING_PLANS, planComparisonRows, planLabel, type BillingPlan } from '@fylink/domain'
 import { PlanCellValue } from './PlanCellValue'
 import type { AccountPhaseProps } from './types'
 

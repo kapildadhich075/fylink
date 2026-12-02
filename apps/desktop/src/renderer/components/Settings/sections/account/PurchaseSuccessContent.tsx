@@ -1,12 +1,12 @@
-import { AccountCodeCard, SuccessBurst, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { AccountCodeCard, SuccessBurst, useTheme } from '@fylink/components'
+import { CheckIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import {
   ACCOUNT_CODE_FILE_NAME,
   accountCodeFile,
   formatAccountCode,
   useCopiedFlag
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { bridgeApi } from '../../../../api/bridgeApi'
 import type { AccountPhaseProps } from './types'
 

@@ -1,6 +1,6 @@
 import { Image, Linking, StyleSheet, View } from 'react-native'
 import Constants from 'expo-constants'
-import { MenuGroup, MenuItem, useTheme } from '@altersend/components'
+import { MenuGroup, MenuItem, useTheme } from '@fylink/components'
 import {
   ArrowUpRightIcon,
   DiscordIcon,
@@ -10,10 +10,10 @@ import {
   HeartIcon,
   LockIcon,
   XIcon
-} from '@altersend/components/icons'
-import type { IconComponent } from '@altersend/components/icons'
-import { aboutLinkGroups, type AboutLinkKey } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components/icons'
+import type { IconComponent } from '@fylink/components/icons'
+import { aboutLinkGroups, type AboutLinkKey } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { Layout } from '@/src/components'
 import { Text } from '@/src/components/ThemedText'
 import brandLogo from '@/assets/images/brand-logo.png'

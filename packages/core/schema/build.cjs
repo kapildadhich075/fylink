@@ -31,7 +31,7 @@ const dbns = db.namespace('altersend')
 
 dbns.collections.register({
   name: 'remembered-peers',
-  schema: '@altersend/remembered-peer',
+  schema: '@fylink/remembered-peer',
   key: ['remoteDevicePubkey']
 })
 

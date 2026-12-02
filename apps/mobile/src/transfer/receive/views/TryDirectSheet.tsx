@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
 import { useRouter } from 'expo-router'
-import { ExternalLink, useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { ExternalLink, useTheme } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { BottomSheet, SheetActions } from '@/src/components'
 import { Text } from '@/src/components/ThemedText'
 

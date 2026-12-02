@@ -1,6 +1,6 @@
-import { useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
-import type { PlanCell } from '@altersend/domain'
+import { useTheme } from '@fylink/components'
+import { CheckIcon } from '@fylink/components/icons'
+import type { PlanCell } from '@fylink/domain'
 
 interface Props {
   cell: PlanCell

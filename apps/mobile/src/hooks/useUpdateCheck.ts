@@ -1,7 +1,7 @@
 import Constants from 'expo-constants'
 import { Directory, File, Paths } from 'expo-file-system'
 import { useCallback, useEffect, useState } from 'react'
-import { isNewerVersion } from '@altersend/domain'
+import { isNewerVersion } from '@fylink/domain'
 
 const CACHE_DIR = 'altersend'
 const CACHE_FILE = 'update-check.json'

@@ -6,7 +6,7 @@ import {
   isPairUrl,
   joinSession,
   webAppUrl
-} from '@altersend/domain'
+} from '@fylink/domain'
 
 let started = false
 let subscription: { remove(): void } | null = null

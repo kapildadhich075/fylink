@@ -6,22 +6,22 @@ const monorepoRoot = path.resolve(projectRoot, '../..')
 
 const config = getDefaultConfig(projectRoot)
 const workspaceSourceAliases = new Map([
-  ['@altersend/core', path.resolve(monorepoRoot, 'packages/core/src/index.ts')],
-  ['@altersend/domain', path.resolve(monorepoRoot, 'packages/domain/src/index.ts')],
-  ['@altersend/components', path.resolve(monorepoRoot, 'packages/components/src/index.ts')],
+  ['@fylink/core', path.resolve(monorepoRoot, 'packages/core/src/index.ts')],
+  ['@fylink/domain', path.resolve(monorepoRoot, 'packages/domain/src/index.ts')],
+  ['@fylink/components', path.resolve(monorepoRoot, 'packages/components/src/index.ts')],
   [
-    '@altersend/components/icons',
+    '@fylink/components/icons',
     path.resolve(monorepoRoot, 'packages/components/src/icons/index.ts')
   ],
   [
-    '@altersend/components/theme',
+    '@fylink/components/theme',
     path.resolve(monorepoRoot, 'packages/components/src/theme/index.ts')
   ],
   [
-    '@altersend/components/theme/raw',
+    '@fylink/components/theme/raw',
     path.resolve(monorepoRoot, 'packages/components/src/theme/tokens.raw.ts')
   ],
-  ['@altersend/locales', path.resolve(monorepoRoot, 'packages/locales/src/index.ts')]
+  ['@fylink/locales', path.resolve(monorepoRoot, 'packages/locales/src/index.ts')]
 ])
 
 config.watchFolders = [monorepoRoot]

@@ -1,4 +1,4 @@
-import type { ConnectReason, ConnectStage, TransferRole } from '@altersend/core'
+import type { ConnectReason, ConnectStage, TransferRole } from '@fylink/core'
 import { formatFileSize, formatItemsCount } from '../format'
 import type { Translate } from '../i18n'
 import { isConnectFailure, type ConnectFailureCode } from '../transfer/errors'

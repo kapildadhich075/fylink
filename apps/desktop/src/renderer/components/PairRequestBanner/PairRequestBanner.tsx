@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import { rememberVote, usePairingSessionStore, useTransferStore } from '@altersend/domain'
-import { Button } from '@altersend/components'
-import { CheckIcon, CloseIcon, deviceIcon } from '@altersend/components/icons'
+import { rememberVote, usePairingSessionStore, useTransferStore } from '@fylink/domain'
+import { Button } from '@fylink/components'
+import { CheckIcon, CloseIcon, deviceIcon } from '@fylink/components/icons'
 import { zLayer } from '../../zLayer'
 
 export function PairRequestBanner() {

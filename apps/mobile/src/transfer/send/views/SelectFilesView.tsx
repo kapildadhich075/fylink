@@ -12,7 +12,7 @@ import {
   useTransferStore,
   type SelectedFile,
   type SendComposeMode
-} from '@altersend/domain'
+} from '@fylink/domain'
 import {
   DropZoneLink,
   ErrorBanner,
@@ -24,9 +24,9 @@ import {
   Textarea,
   Button,
   useTheme
-} from '@altersend/components'
-import { MessageSquareIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components'
+import { MessageSquareIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 
 export function SelectFilesView() {
   const { t } = useTranslation(['send', 'common'])

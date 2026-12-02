@@ -3,7 +3,7 @@ import {
   type RendererTransferEvent,
   type TransferMethod,
   type TransferRPC
-} from '@altersend/core'
+} from '@fylink/core'
 
 function requireBridge(): Bridge {
   if (typeof window === 'undefined' || !window.bridge) {

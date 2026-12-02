@@ -1,4 +1,4 @@
-import { onboardingStepKinds, type OnboardingStepKind } from '@altersend/domain'
+import { onboardingStepKinds, type OnboardingStepKind } from '@fylink/domain'
 import desktopDemoPoster from '../../../../../../assets/onboarding/desktop-demo-poster.png'
 import desktopDemoVideo from '../../../../../../assets/onboarding/desktop-demo.mp4'
 import receiveDark from '../../../../../../assets/onboarding/desktop-receive-dark.png'

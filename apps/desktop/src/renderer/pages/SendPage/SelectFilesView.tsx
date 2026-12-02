@@ -7,9 +7,9 @@ import {
   LinkRow,
   Textarea,
   useTheme
-} from '@altersend/components'
-import { FolderIcon, MessageSquareIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components'
+import { FolderIcon, MessageSquareIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import {
   addSelectedFiles,
   type BrowserFileLike,
@@ -21,7 +21,7 @@ import {
   removeSelectedFile,
   useTransferStore,
   type SendComposeMode
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { AddFilesModal } from '../../components'
 import { bridgeApi } from '../../api/bridgeApi'
 

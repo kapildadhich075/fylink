@@ -11,7 +11,7 @@ const VERSION = 1
 // eslint-disable-next-line no-unused-vars
 let version = VERSION
 
-// @altersend/remembered-peer
+// @fylink/remembered-peer
 const encoding0 = {
   preencode(state, m) {
     c.string.preencode(state, m.remoteDevicePubkey)
@@ -77,7 +77,7 @@ function getEnum(name) {
 
 function getEncoding(name) {
   switch (name) {
-    case '@altersend/remembered-peer':
+    case '@fylink/remembered-peer':
       return encoding0
     default:
       throw new Error('Encoder not found ' + name)

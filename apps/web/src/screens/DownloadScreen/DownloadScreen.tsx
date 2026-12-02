@@ -7,16 +7,16 @@ import {
   rowKey,
   ToggleSwitch,
   useTheme
-} from '@altersend/components'
-import { ArrowLeftIcon, CheckIcon, DownloadIcon, PlayIcon } from '@altersend/components/icons'
+} from '@fylink/components'
+import { ArrowLeftIcon, CheckIcon, DownloadIcon, PlayIcon } from '@fylink/components/icons'
 import {
   formatTransferRate,
   getDownloadRowLabels,
   getPrimaryDownloadLabel,
   useCopiedFlag
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { useEffect, useState } from 'react'
-import { useTranslation } from '@altersend/locales'
+import { useTranslation } from '@fylink/locales'
 import {
   BLOCK_WIDTH,
   Card,

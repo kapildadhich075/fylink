@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/web",
+  "name": "@fylink/web",
   "version": "2.1.0",
   "description": "Browser receiver for AlterSend — no install, end-to-end encrypted.",
   "license": "Apache-2.0",
@@ -14,9 +14,9 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@altersend/components": "2.1.0",
-    "@altersend/drive": "2.1.0",
-    "@altersend/locales": "2.1.0",
+    "@fylink/components": "2.1.0",
+    "@fylink/drive": "2.1.0",
+    "@fylink/locales": "2.1.0",
     "@hyperswarm/dht-relay": "^0.4.3",
     "@noble/curves": "^2.2.0",
     "b4a": "^1.8.1",

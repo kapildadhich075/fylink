@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native'
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 
 interface SheetActionsProps {
   primaryLabel: string

@@ -1,7 +1,7 @@
-import { Button, Modal } from '@altersend/components'
-import { CloseIcon } from '@altersend/components/icons'
-import { highlightsForPlatform, type ReleaseNote } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, Modal } from '@fylink/components'
+import { CloseIcon } from '@fylink/components/icons'
+import { highlightsForPlatform, type ReleaseNote } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import updateSvg from '../../../../../../assets/update.svg'
 
 interface WhatsNewModalProps {

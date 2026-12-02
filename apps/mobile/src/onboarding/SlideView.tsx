@@ -1,6 +1,6 @@
 import { memo } from 'react'
-import { useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { StyleSheet, View } from 'react-native'
 import { Text } from '@/src/components/ThemedText'
 import { BottomFade } from './BottomFade'

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { IncomingFileOffer } from '@altersend/core'
+import type { IncomingFileOffer } from '@fylink/core'
 import { NATIVE_RELAY_MAX_BYTES } from '../constants/transfer'
 import { exceedsFreeRelay, isReceiveRelayLimited, isRelayLimited } from './relayLimit'
 

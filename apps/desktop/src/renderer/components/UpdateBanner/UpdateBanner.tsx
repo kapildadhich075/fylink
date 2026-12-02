@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Button, Modal } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button, Modal } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { bridgeApi } from '../../api/bridgeApi'
 import updateSvg from '../../../../../../assets/update.svg'
 

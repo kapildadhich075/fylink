@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/components",
+  "name": "@fylink/components",
   "version": "2.1.0",
   "private": true,
   "type": "module",
@@ -73,7 +73,7 @@
     }
   },
   "dependencies": {
-    "@altersend/domain": "2.1.0",
+    "@fylink/domain": "2.1.0",
     "react-strict-dom": "^0.0.55"
   },
   "devDependencies": {

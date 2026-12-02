@@ -1,4 +1,4 @@
-import { ExternalLink } from '@altersend/components'
+import { ExternalLink } from '@fylink/components'
 import {
   discordUrl,
   downloadUrl,
@@ -7,8 +7,8 @@ import {
   supportEmail,
   termsOfServiceUrl,
   xUrl
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { productName } from '../../branding'
 import { BLOCK_WIDTH } from '../Card'
 

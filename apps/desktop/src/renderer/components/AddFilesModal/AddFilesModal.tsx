@@ -1,6 +1,6 @@
-import { LinkRow, Modal, useTheme } from '@altersend/components'
-import { FileIcon, FolderIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { LinkRow, Modal, useTheme } from '@fylink/components'
+import { FileIcon, FolderIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 
 interface AddFilesModalProps {
   open: boolean

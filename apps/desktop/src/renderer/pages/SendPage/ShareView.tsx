@@ -11,8 +11,8 @@ import {
   useCopiedFlag,
   useShareViewModel,
   type ConnectedDeviceRow
-} from '@altersend/domain'
-import { Button, LinkCard, LinkRow, ProTag, WaitingRadar, useTheme } from '@altersend/components'
+} from '@fylink/domain'
+import { Button, LinkCard, LinkRow, ProTag, WaitingRadar, useTheme } from '@fylink/components'
 import {
   ChevronsUpDownIcon,
   deviceIcon,
@@ -20,8 +20,8 @@ import {
   MessageSquareIcon,
   QrCodeIcon,
   ShareIcon
-} from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import { Popover, QRCode, QRModal, useToast } from '../../components'
 import { CopyLinkButton } from './CopyLinkButton'
 import { TopicCopyButton } from './TopicCopyButton'

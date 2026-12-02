@@ -1,6 +1,6 @@
-import { Button, Spinner } from '@altersend/components'
-import { InfoIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, Spinner } from '@fylink/components'
+import { InfoIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import { TransferActionGroup, TransferCardFrame } from '../../components'
 import { openSettingsPanel } from '../../components/Settings'
 import { ConnectFailureActions } from './ConnectFailureActions'
@@ -21,7 +21,7 @@ import {
   useReceiveStep,
   useSubscriptionStore,
   useTransferStore
-} from '@altersend/domain'
+} from '@fylink/domain'
 
 export default function ReceivePage() {
   const { t } = useTranslation(['receive', 'common'])

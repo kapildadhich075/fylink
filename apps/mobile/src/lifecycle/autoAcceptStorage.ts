@@ -1,5 +1,5 @@
 import { Directory, File, Paths } from 'expo-file-system'
-import type { AutoAcceptStoragePort } from '@altersend/domain'
+import type { AutoAcceptStoragePort } from '@fylink/domain'
 
 const DIRNAME = 'altersend'
 const FILENAME = 'devices.auto-accept'

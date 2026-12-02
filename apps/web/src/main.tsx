@@ -5,8 +5,8 @@ import {
   applyDocumentTheme,
   getSystemTheme,
   resolveThemePreference
-} from '@altersend/components'
-import { initI18n, resolveLocalePreference } from '@altersend/locales'
+} from '@fylink/components'
+import { initI18n, resolveLocalePreference } from '@fylink/locales'
 import App from './App'
 import { productName } from './branding'
 import { getBrowserLocales, getSavedLocalePreference } from './localePreference'

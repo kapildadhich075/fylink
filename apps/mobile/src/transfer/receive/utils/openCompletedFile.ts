@@ -1,6 +1,6 @@
 import { Linking, Platform } from 'react-native'
 import * as Sharing from 'expo-sharing'
-import { transferStore } from '@altersend/domain'
+import { transferStore } from '@fylink/domain'
 import { openContentUri } from '@/modules/media-store'
 import { guessMimeType } from './downloadHandlers'
 

@@ -3,10 +3,10 @@ import {
   formatItemsCount,
   useIncomingInvite,
   type IncomingInvite
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
-import { Button } from '@altersend/components'
-import { CheckIcon, CloseIcon, deviceIcon } from '@altersend/components/icons'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
+import { Button } from '@fylink/components'
+import { CheckIcon, CloseIcon, deviceIcon } from '@fylink/components/icons'
 import { autoAcceptStoragePort } from '../../lifecycle/autoAcceptStorage'
 import { zLayer } from '../../zLayer'
 

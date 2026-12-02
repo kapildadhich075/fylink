@@ -7,8 +7,8 @@ import {
   useTransferStore,
   useWhatsNew,
   type IncomingInvite
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { bridgeApi, hasBridge } from './api/bridgeApi'
 import {
   ConfirmDialog,

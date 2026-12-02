@@ -1,6 +1,6 @@
 import { useFonts } from 'expo-font'
 
-import { BUNDLED_FONT_FAMILIES } from '@altersend/components'
+import { BUNDLED_FONT_FAMILIES } from '@fylink/components'
 import japaneseRegularFont from '../../../../assets/fonts/NotoSans-JP-Regular.ttf'
 import japaneseBoldFont from '../../../../assets/fonts/NotoSans-JP-Bold.ttf'
 import koreanRegularFont from '../../../../assets/fonts/NotoSans-KR-Regular.ttf'

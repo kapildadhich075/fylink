@@ -15,7 +15,7 @@ import type {
   JoinReply,
   ShareFileRequest,
   ShareFilesReply
-} from '@altersend/core'
+} from '@fylink/core'
 import type { IncomingInvite } from './types'
 
 const setError = (code: TransferErrorCode, error: unknown): void => {

@@ -1,6 +1,6 @@
-import { ExternalLink, StatusState } from '@altersend/components'
-import { useConnectingStatus } from '@altersend/domain'
-import { Trans, useTranslation } from '@altersend/locales'
+import { ExternalLink, StatusState } from '@fylink/components'
+import { useConnectingStatus } from '@fylink/domain'
+import { Trans, useTranslation } from '@fylink/locales'
 import { openSettingsPanel } from '../../components/Settings'
 
 export function ReceiveConnectingView() {

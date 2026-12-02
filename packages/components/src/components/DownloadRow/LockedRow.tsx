@@ -1,4 +1,4 @@
-import type { ReceiveRow } from '@altersend/domain'
+import type { ReceiveRow } from '@fylink/domain'
 import type { DownloadRowLock } from './DownloadRow'
 import { LinkRow } from '../LinkRow'
 import { ProTag } from '../ProTag'

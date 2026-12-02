@@ -1,4 +1,4 @@
-import { onboardingStepKinds, type OnboardingStepKind } from '@altersend/domain'
+import { onboardingStepKinds, type OnboardingStepKind } from '@fylink/domain'
 import { STEP_MEDIA } from './media'
 import type { StepMedia } from './types'
 

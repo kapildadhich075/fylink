@@ -1,6 +1,6 @@
 {
   "private": true,
-  "name": "@altersend/mobile",
+  "name": "@fylink/mobile",
   "version": "2.1.0",
   "description": "AlterSend mobile app (React Native / Expo)",
   "main": "expo-router/entry",
@@ -35,10 +35,10 @@
   },
   "homepage": "https://github.com/denislupookov/altersend#readme",
   "dependencies": {
-    "@altersend/components": "2.1.0",
-    "@altersend/core": "2.1.0",
-    "@altersend/domain": "2.1.0",
-    "@altersend/locales": "2.1.0",
+    "@fylink/components": "2.1.0",
+    "@fylink/core": "2.1.0",
+    "@fylink/domain": "2.1.0",
+    "@fylink/locales": "2.1.0",
     "@expo/ui": "~56.0.25",
     "@expo/vector-icons": "^15.0.2",
     "@sentry/react-native": "^8.21.0",

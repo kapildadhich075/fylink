@@ -8,20 +8,20 @@ import {
   getSystemTheme,
   resolveThemePreference,
   type ThemePreference
-} from '@altersend/components'
+} from '@fylink/components'
 import {
   getLocaleFontFamily,
   initI18n,
   isSupportedLocaleCode,
   resolveLocalePreference,
   useTranslation
-} from '@altersend/locales'
+} from '@fylink/locales'
 import {
   bindTransferApi,
   startBackgroundReconnectEffect,
   startDownloadRetryEffect,
   startPeerWatchdog
-} from '@altersend/domain'
+} from '@fylink/domain'
 import App from './App.js'
 import { bridgeApi, hasBridge } from './api/bridgeApi'
 import { startDeepLinkHandler } from './lifecycle/deepLinkHandler'

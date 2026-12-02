@@ -1,6 +1,6 @@
 import b4a from 'b4a'
 import crypto from 'hypercore-crypto'
-import { TOPIC_AUTH_VERSION, topicProof } from '@altersend/core/topic-auth'
+import { TOPIC_AUTH_VERSION, topicProof } from '@fylink/core/topic-auth'
 import {
   createPeerProtocol,
   type FileOffer,

@@ -4,7 +4,7 @@ import {
   firstFreePath,
   type Bitmap,
   type DriveChannel
-} from '@altersend/drive'
+} from '@fylink/drive'
 import {
   type AbortLike,
   getDirname,

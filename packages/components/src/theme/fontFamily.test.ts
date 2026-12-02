@@ -110,7 +110,7 @@ describe('font family tokens', () => {
       'utf8'
     )
 
-    expect(metroSource).toContain("'@altersend/components'")
+    expect(metroSource).toContain("'@fylink/components'")
     expect(metroSource).toContain('packages/components/src/index.ts')
     expect(metroSource).toContain('resolveRequest')
   })

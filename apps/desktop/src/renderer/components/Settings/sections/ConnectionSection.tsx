@@ -1,13 +1,13 @@
 import { useMemo } from 'react'
-import { RelaySettingsCard } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { RelaySettingsCard } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import {
   relayErrorText,
   relaySettingsLabels,
   relayTestText,
   selfHostSetupUrl,
   useRelaySettings
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { bridgeApi } from '../../../api/bridgeApi'
 import { relayStoragePort } from '../../../lifecycle/relayStorage'
 import { SectionShell } from './SectionShell'

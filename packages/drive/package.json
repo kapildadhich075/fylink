@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/drive",
+  "name": "@fylink/drive",
   "version": "2.1.0",
   "type": "module",
   "main": "./dist/native.js",

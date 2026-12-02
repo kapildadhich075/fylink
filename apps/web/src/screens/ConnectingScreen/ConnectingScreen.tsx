@@ -1,5 +1,5 @@
-import { Badge, Button, LinkRow, RowGroup, Spinner, useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Badge, Button, LinkRow, RowGroup, Spinner, useTheme } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { Card, CardFooter, CardStatusRow, ScreenIntro } from '../../components'
 import { useIsCompact } from '../../useIsCompact'
 

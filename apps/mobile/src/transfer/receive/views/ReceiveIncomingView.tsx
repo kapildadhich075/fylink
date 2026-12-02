@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Linking, View, StyleSheet } from 'react-native'
 import * as Clipboard from 'expo-clipboard'
-import { DownloadRow, ReceivedTextRow, RowGroup, rowKey, useTheme } from '@altersend/components'
+import { DownloadRow, ReceivedTextRow, RowGroup, rowKey, useTheme } from '@fylink/components'
 import {
   formatTransferRate,
   getDownloadRowLabels,
@@ -11,8 +11,8 @@ import {
   useReceiveActions,
   useReceiveDownloads,
   type ReceiveRow
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { lightTap } from '@/src/haptics'
 import { openCompletedFile } from '../utils/openCompletedFile'
 import { Text } from '@/src/components/ThemedText'

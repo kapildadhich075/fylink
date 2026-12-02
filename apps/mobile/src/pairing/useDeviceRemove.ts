@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import type { DeviceRenameTarget } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import type { DeviceRenameTarget } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { useToast } from '@/src/components/Toast'
 import type { ConfirmDialogProps } from '@/src/components/ConfirmDialog'
 import { SHEET_TRANSITION_MS } from './useDeviceRename'

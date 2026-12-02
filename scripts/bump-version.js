@@ -26,11 +26,11 @@ const packages = [
 ]
 
 const internalPackages = [
-  '@altersend/core',
-  '@altersend/locales',
-  '@altersend/domain',
-  '@altersend/components',
-  '@altersend/drive'
+  '@fylink/core',
+  '@fylink/locales',
+  '@fylink/domain',
+  '@fylink/components',
+  '@fylink/drive'
 ]
 
 for (const rel of packages) {

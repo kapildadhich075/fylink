@@ -5,8 +5,8 @@ import {
   renamePeer,
   usePairingSession,
   type DeviceRenameTarget
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { useToast } from '@/src/components/Toast'
 import { SHEET_TRANSITION_MS, useDeviceRename } from './useDeviceRename'
 import { useDeviceRemove } from './useDeviceRemove'

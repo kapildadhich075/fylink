@@ -1,4 +1,4 @@
-import type { AccountModel } from '@altersend/domain'
+import type { AccountModel } from '@fylink/domain'
 
 export interface AccountPhaseProps {
   model: AccountModel

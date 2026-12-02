@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/core",
+  "name": "@fylink/core",
   "version": "2.1.0",
   "type": "module",
   "main": "./dist/index.js",
@@ -30,7 +30,7 @@
     "schema": "node schema/build.cjs"
   },
   "dependencies": {
-    "@altersend/drive": "2.1.0",
+    "@fylink/drive": "2.1.0",
     "b4a": "^1.8.0",
     "bare-buffer": "^3.6.0",
     "bare-crypto": "^1.14.0",

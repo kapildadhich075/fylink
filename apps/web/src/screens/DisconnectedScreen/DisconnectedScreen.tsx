@@ -1,6 +1,6 @@
-import { useTheme } from '@altersend/components'
-import { CheckIcon, RotateCwIcon, UnlinkIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@fylink/components'
+import { CheckIcon, RotateCwIcon, UnlinkIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import { ScreenIntro, StatusCard } from '../../components'
 import type { TransferFile } from '../../types'
 

@@ -8,10 +8,10 @@ import {
   ThemeType,
   ToggleSwitch,
   useTheme
-} from '@altersend/components'
-import { FolderIcon } from '@altersend/components/icons'
-import { useAutoAcceptSetting } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components'
+import { FolderIcon } from '@fylink/components/icons'
+import { useAutoAcceptSetting } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { bridgeApi } from '../../../api/bridgeApi'
 import { autoAcceptStoragePort } from '../../../lifecycle/autoAcceptStorage'
 import { useToast } from '../../Toast'

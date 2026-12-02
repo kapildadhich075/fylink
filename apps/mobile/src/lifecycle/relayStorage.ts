@@ -4,7 +4,7 @@ import {
   parseCustomRelayString,
   type CustomRelayInput,
   type RelayStoragePort
-} from '@altersend/domain'
+} from '@fylink/domain'
 
 const DIRNAME = 'altersend'
 const MARKER_FILENAME = 'relay.disabled'

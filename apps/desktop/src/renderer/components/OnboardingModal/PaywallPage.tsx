@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { ExternalLink } from '@altersend/components'
-import { useAccount, type AccountPhase } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { ExternalLink } from '@fylink/components'
+import { useAccount, type AccountPhase } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { accountAdapter } from '../../lifecycle/account'
 import {
   CheckoutWaitingStatus,

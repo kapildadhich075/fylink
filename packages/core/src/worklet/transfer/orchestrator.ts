@@ -60,7 +60,7 @@ import {
   type PeerDownloadStatus
 } from './download-events'
 import type { DownloadLifecycleEvent, DownloaderCallbacks } from './download-events'
-import type { DriveChannel } from '@altersend/drive'
+import type { DriveChannel } from '@fylink/drive'
 import { PeerIdentityStore } from './peer-identity-store'
 import { TransferSender } from './sender'
 import { TransferReceiver } from './receiver'

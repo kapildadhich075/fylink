@@ -8,9 +8,9 @@ import {
   type LocaleOption,
   type LocalePreference,
   type SupportedLocaleCode
-} from '@altersend/locales'
-import { LinkCard, LinkRow, getNativeFontFamilyName, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
+} from '@fylink/locales'
+import { LinkCard, LinkRow, getNativeFontFamilyName, useTheme } from '@fylink/components'
+import { CheckIcon } from '@fylink/components/icons'
 import { Layout } from '@/src/components'
 import {
   getLocalePreferenceSnapshot,

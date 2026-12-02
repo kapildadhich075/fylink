@@ -1,4 +1,4 @@
-import { useTranslation } from '@altersend/locales'
+import { useTranslation } from '@fylink/locales'
 import logo from '../../../../../../assets/fylink.svg'
 import loadingSvg from '../../../../../../assets/loading.svg'
 

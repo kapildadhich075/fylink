@@ -4,8 +4,8 @@ import {
   ThemeProvider,
   ThemeType,
   useTheme
-} from '@altersend/components'
-import type { Theme, ThemePreference } from '@altersend/components'
+} from '@fylink/components'
+import type { Theme, ThemePreference } from '@fylink/components'
 import {
   bindTransferApi,
   startBackgroundReconnectEffect,
@@ -14,14 +14,14 @@ import {
   useSimulatedLoading,
   useSubscriptionStore,
   useWhatsNew
-} from '@altersend/domain'
+} from '@fylink/domain'
 import {
   getLocaleFontFamily,
   initI18n,
   isSupportedLocaleCode,
   resolveLocalePreference,
   useTranslation
-} from '@altersend/locales'
+} from '@fylink/locales'
 import Constants from 'expo-constants'
 import { Stack } from 'expo-router'
 import { Platform, StyleSheet, View } from 'react-native'

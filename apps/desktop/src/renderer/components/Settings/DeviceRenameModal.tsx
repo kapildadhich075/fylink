@@ -1,6 +1,6 @@
-import { Button, Input, Modal } from '@altersend/components'
-import { useDeviceRenameForm } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, Input, Modal } from '@fylink/components'
+import { useDeviceRenameForm } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 
 interface DeviceRenameModalProps {
   open: boolean

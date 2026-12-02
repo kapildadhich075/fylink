@@ -1,7 +1,7 @@
-import { Button, Input } from '@altersend/components'
-import { ClipboardIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
-import { ACCOUNT_CODE_DISPLAY_LENGTH } from '@altersend/domain'
+import { Button, Input } from '@fylink/components'
+import { ClipboardIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
+import { ACCOUNT_CODE_DISPLAY_LENGTH } from '@fylink/domain'
 import { bridgeApi } from '../../../../api/bridgeApi'
 import type { AccountPhaseProps } from './types'
 

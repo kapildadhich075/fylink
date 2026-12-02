@@ -1,4 +1,4 @@
-import type { OnboardingStepKind } from '@altersend/domain'
+import type { OnboardingStepKind } from '@fylink/domain'
 import deviceFrame from '../../../../assets/onboarding/device-frame.png'
 import sendDemoPoster from '../../../../assets/onboarding/send-demo-poster.png'
 import sendDemoVideo from '../../../../assets/onboarding/send-demo.mp4'

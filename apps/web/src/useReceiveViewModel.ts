@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { isValidJoinCode } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { isValidJoinCode } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { connect, connectErrorCode, type Connection } from './transfer'
 import { shouldZip, isInAppBrowser, ZipDownload } from './transfer/storage'
 import type { FileOffer, TextOffer } from './transfer/peerProtocol'

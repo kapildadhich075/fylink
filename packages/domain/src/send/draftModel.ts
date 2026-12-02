@@ -1,4 +1,4 @@
-import type { RendererTransferEvent } from '@altersend/core'
+import type { RendererTransferEvent } from '@fylink/core'
 import type { SendDraftPhase } from './pageUi'
 import type { BrowserFileLike, SelectedFile, SenderUploadItem } from './draftTypes'
 

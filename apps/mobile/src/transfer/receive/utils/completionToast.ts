@@ -1,6 +1,6 @@
 import { Linking, Platform } from 'react-native'
-import type { SaveDestination } from '@altersend/domain'
-import { i18nextInstance } from '@altersend/locales'
+import type { SaveDestination } from '@fylink/domain'
+import { i18nextInstance } from '@fylink/locales'
 import { openDownloadsFolder, openGallery } from '@/modules/media-store'
 import type { ShowToastInput } from '@/src/components/Toast'
 

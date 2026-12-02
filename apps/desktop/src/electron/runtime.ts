@@ -9,7 +9,7 @@ import {
   type RendererTransferEvent,
   type TransferMethod,
   type WorkerClient
-} from '@altersend/core'
+} from '@fylink/core'
 import { migrateLegacyStore, writeFileViaTemp } from './store/index.js'
 import { isMac, isLinux, isWindows } from 'which-runtime'
 import { command, flag, sloppy } from 'paparam'

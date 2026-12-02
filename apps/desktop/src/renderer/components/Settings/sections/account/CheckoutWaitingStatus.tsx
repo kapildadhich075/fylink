@@ -1,6 +1,6 @@
-import { WaitingState } from '@altersend/components'
-import { GlobeIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { WaitingState } from '@fylink/components'
+import { GlobeIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import type { AccountPhaseProps } from './types'
 
 export function CheckoutWaitingStatus({ model, errorText }: AccountPhaseProps) {

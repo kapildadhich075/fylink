@@ -2,7 +2,7 @@ import {
   SYSTEM_LOCALE_PREFERENCE,
   normalizeLocalePreference,
   type LocalePreference
-} from '@altersend/locales'
+} from '@fylink/locales'
 
 const KEY = 'altersend.locale.preference'
 

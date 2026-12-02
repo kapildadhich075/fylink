@@ -1,4 +1,4 @@
-import { Button } from '@altersend/components'
+import { Button } from '@fylink/components'
 import {
   CONNECT_FAILURE_FIX_LABEL,
   clearSession,
@@ -7,8 +7,8 @@ import {
   useSubscriptionStore,
   useTransferStore,
   type ConnectFailureCode
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { TransferActionGroup } from '../../components'
 import { openSettingsPanel } from '../../components/Settings'
 

@@ -1,7 +1,7 @@
 import { NativeTabs } from 'expo-router/unstable-native-tabs'
 import { Ionicons } from '@expo/vector-icons'
-import { ThemeType, useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { ThemeType, useTheme } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 
 export default function TabLayout() {
   const { t } = useTranslation(['common'])

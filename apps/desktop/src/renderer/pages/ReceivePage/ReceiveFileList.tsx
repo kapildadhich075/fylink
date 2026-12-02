@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import { DownloadRow, ReceivedTextRow, RowGroup, rowKey } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { DownloadRow, ReceivedTextRow, RowGroup, rowKey } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import {
   formatTransferRate,
   getDownloadRowLabels,
@@ -10,7 +10,7 @@ import {
   useReceiveActions,
   useReceiveDownloads,
   type ReceiveRow
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { TransferActionGroup } from '../../components'
 import { bridgeApi } from '../../api/bridgeApi'
 

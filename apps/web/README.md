@@ -13,7 +13,7 @@ npm run dev -w apps/web
 ## How it works
 
 - Reaches the sender over a WebSocket→DHT relay in `transfer/relay.ts` — races the
-  built-in relays and keeps the fastest. Files stream in via `@altersend/drive`.
+  built-in relays and keeps the fastest. Files stream in via `@fylink/drive`.
 - **Saving** (`transfer/storage/`): streams to a browser download where supported;
   bundles multiple files into a single streamed `.zip` on mobile (browsers can't
   reliably save many downloads at once). In-app browsers (Telegram, …) can't save

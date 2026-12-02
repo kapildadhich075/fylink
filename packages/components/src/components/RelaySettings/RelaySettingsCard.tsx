@@ -6,7 +6,7 @@ import { ExternalLink } from '../ExternalLink'
 import { RadioGroup } from '../Radio'
 import type { RadioOption } from '../Radio'
 import { styles } from './styles'
-import type { RelayMode } from '@altersend/domain'
+import type { RelayMode } from '@fylink/domain'
 import type { RelaySettingsCardProps } from './types'
 
 const MODES: RelayMode[] = ['altersend', 'custom', 'off']

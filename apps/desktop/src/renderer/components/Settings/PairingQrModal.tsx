@@ -1,6 +1,6 @@
-import { Modal } from '@altersend/components'
-import { buildPairUrl, useCopiedFlag } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Modal } from '@fylink/components'
+import { buildPairUrl, useCopiedFlag } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { QRCode } from '../QRCode'
 import { TopicCopyButton } from '../../pages/SendPage/TopicCopyButton'
 

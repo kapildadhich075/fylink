@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { SectionShell } from '../SectionShell'
 import { PurchaseSuccessContent } from './PurchaseSuccessContent'
 import { SavedCodeDialog } from './SavedCodeDialog'

@@ -1,4 +1,4 @@
-import { Button, SegmentedProgress } from '@altersend/components'
+import { Button, SegmentedProgress } from '@fylink/components'
 
 export interface FooterAction {
   label: string

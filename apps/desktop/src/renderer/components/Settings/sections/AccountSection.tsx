@@ -1,6 +1,6 @@
 import type { ReactElement } from 'react'
-import { useTranslation } from '@altersend/locales'
-import type { AccountModel, AccountPhase } from '@altersend/domain'
+import { useTranslation } from '@fylink/locales'
+import type { AccountModel, AccountPhase } from '@fylink/domain'
 import {
   CheckoutWaiting,
   CodeEntry,

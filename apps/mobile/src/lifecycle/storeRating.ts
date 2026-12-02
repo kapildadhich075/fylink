@@ -1,5 +1,5 @@
 import { Linking, Platform } from 'react-native'
-import { playStoreUrl } from '@altersend/domain'
+import { playStoreUrl } from '@fylink/domain'
 
 export const RATE_AFTER_DISMISS_MS = 650
 

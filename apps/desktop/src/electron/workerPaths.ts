@@ -11,14 +11,14 @@ export function getAppPath(): string | null {
 
 export function getWorkerEntryPath(): string {
   if (app.isPackaged) {
-    return path.join(app.getAppPath(), 'node_modules/@altersend/core/dist/worklet/index.js')
+    return path.join(app.getAppPath(), 'node_modules/@fylink/core/dist/worklet/index.js')
   }
   return path.join(app.getAppPath(), '../../packages/core/dist/worklet/index.js')
 }
 
 export function getWorkerClientPath(): string {
   if (app.isPackaged) {
-    return path.join(app.getAppPath(), 'node_modules/@altersend/core/dist/client/worker-client.js')
+    return path.join(app.getAppPath(), 'node_modules/@fylink/core/dist/client/worker-client.js')
   }
   return path.join(app.getAppPath(), '../../packages/core/dist/client/worker-client.js')
 }

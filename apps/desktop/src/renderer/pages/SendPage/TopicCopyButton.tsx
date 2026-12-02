@@ -1,6 +1,6 @@
-import { useTranslation } from '@altersend/locales'
-import { Button, Input } from '@altersend/components'
-import { CheckIcon, CopyIcon } from '@altersend/components/icons'
+import { useTranslation } from '@fylink/locales'
+import { Button, Input } from '@fylink/components'
+import { CheckIcon, CopyIcon } from '@fylink/components/icons'
 
 interface TopicCopyButtonProps {
   topic: string

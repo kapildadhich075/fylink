@@ -7,7 +7,7 @@ import {
   type RendererTransferEvent,
   type TransferErrorCode,
   type TransferRole
-} from '@altersend/core'
+} from '@fylink/core'
 import type {
   DownloadItemState,
   ReceiveDownloadStatusEvent,

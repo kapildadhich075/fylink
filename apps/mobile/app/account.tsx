@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { useTranslation } from '@altersend/locales'
-import type { AccountPhase } from '@altersend/domain'
+import { useTranslation } from '@fylink/locales'
+import type { AccountPhase } from '@fylink/domain'
 import { useLocalSearchParams, useRouter } from 'expo-router'
 import {
   ApprovalWaiting,

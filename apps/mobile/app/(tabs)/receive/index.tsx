@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { useFocusEffect, useRouter } from 'expo-router'
 import {
   JOIN_CODE_PATTERN,
@@ -12,8 +12,8 @@ import {
   useReceiveDownloads,
   useReceiveStep,
   useTransferStore
-} from '@altersend/domain'
-import { clearSession, joinSession } from '@altersend/domain'
+} from '@fylink/domain'
+import { clearSession, joinSession } from '@fylink/domain'
 import { ReceiveInterruptedView, ReceiveJoinView } from '@/src/transfer/receive'
 import { useErrorToast } from '@/src/transfer/receive/utils/useErrorToast'
 import { errorTap } from '@/src/haptics'

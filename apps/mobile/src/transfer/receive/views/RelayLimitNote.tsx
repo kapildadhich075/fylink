@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { StyleSheet, View } from 'react-native'
-import { Button, useTheme } from '@altersend/components'
-import { InfoIcon } from '@altersend/components/icons'
-import { NATIVE_RELAY_MAX_LABEL } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, useTheme } from '@fylink/components'
+import { InfoIcon } from '@fylink/components/icons'
+import { NATIVE_RELAY_MAX_LABEL } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { Text } from '@/src/components/ThemedText'
 import { TryDirectSheet } from './TryDirectSheet'
 

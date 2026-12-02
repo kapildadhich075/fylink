@@ -1,6 +1,6 @@
 import { AppState, Linking } from 'react-native'
 import * as SecureStore from 'expo-secure-store'
-import { accountApiUrl, createAccountRuntime, type AccountStorage } from '@altersend/domain'
+import { accountApiUrl, createAccountRuntime, type AccountStorage } from '@fylink/domain'
 import { mobileApi } from '@/src/api/mobileApi'
 import { purchaseAdapter, purchasesReady } from './purchases'
 import { isRelayEnabled } from './relayStorage'

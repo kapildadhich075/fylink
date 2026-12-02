@@ -10,16 +10,16 @@
     "allowJs": true,
     "moduleSuffixes": [".web", ""],
     "paths": {
-      "@altersend/core": ["./src/stubs/altersend-core.ts"],
-      "@altersend/core/topic-auth": ["../../packages/core/src/worklet/transfer/topic-auth.ts"],
-      "@altersend/core/protocol": ["../../packages/core/src/worklet/transfer/protocol.ts"],
-      "@altersend/drive": ["../../packages/drive/src/index.ts"],
-      "@altersend/drive/transport": ["../../packages/drive/src/transport.ts"],
-      "@altersend/domain": ["../../packages/domain/src"],
-      "@altersend/locales": ["../../packages/locales/src"],
-      "@altersend/components": ["../../packages/components/src"],
-      "@altersend/components/icons": ["../../packages/components/src/icons"],
-      "@altersend/components/theme": ["../../packages/components/src/theme"]
+      "@fylink/core": ["./src/stubs/altersend-core.ts"],
+      "@fylink/core/topic-auth": ["../../packages/core/src/worklet/transfer/topic-auth.ts"],
+      "@fylink/core/protocol": ["../../packages/core/src/worklet/transfer/protocol.ts"],
+      "@fylink/drive": ["../../packages/drive/src/index.ts"],
+      "@fylink/drive/transport": ["../../packages/drive/src/transport.ts"],
+      "@fylink/domain": ["../../packages/domain/src"],
+      "@fylink/locales": ["../../packages/locales/src"],
+      "@fylink/components": ["../../packages/components/src"],
+      "@fylink/components/icons": ["../../packages/components/src/icons"],
+      "@fylink/components/theme": ["../../packages/components/src/theme"]
     }
   },
   "include": ["src/**/*", "../../packages/core/src/types.d.ts"],

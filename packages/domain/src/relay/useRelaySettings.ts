@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { SetRelayConfigInput, TestCustomRelayReply } from '@altersend/core'
+import type { SetRelayConfigInput, TestCustomRelayReply } from '@fylink/core'
 import {
   formatCustomRelayString,
   parseCustomRelayString,

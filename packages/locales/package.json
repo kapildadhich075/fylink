@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/locales",
+  "name": "@fylink/locales",
   "version": "2.1.0",
   "type": "module",
   "main": "./dist/index.js",

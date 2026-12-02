@@ -1,6 +1,6 @@
-import { StatusState } from '@altersend/components'
-import { getConnectFailureStatus, type ConnectFailureCode } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { StatusState } from '@fylink/components'
+import { getConnectFailureStatus, type ConnectFailureCode } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 
 interface ConnectFailureViewProps {
   code: ConnectFailureCode

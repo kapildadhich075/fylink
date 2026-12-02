@@ -6,7 +6,7 @@ import type {
   RelaySettingsError,
   RelaySettingsLabels,
   RelayTestState
-} from '@altersend/domain'
+} from '@fylink/domain'
 
 export interface RelaySettingsFormState {
   selected: RelayMode

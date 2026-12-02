@@ -2,7 +2,7 @@ import {
   SYSTEM_THEME_PREFERENCE,
   normalizeThemePreference,
   type ThemePreference
-} from '@altersend/components'
+} from '@fylink/components'
 
 const KEY = 'altersend.theme.preference'
 

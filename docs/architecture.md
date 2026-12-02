@@ -46,7 +46,7 @@ The protocol layer, running entirely inside a **Bare worklet** (a lightweight JS
 - `worklet/index.ts` — entrypoint; wires Bare IPC → RPC server → orchestrator
 - `worklet/transfer/orchestrator.ts` — top-level coordinator; owns session lifecycle + state, composes the subsystems below
 - `worklet/transfer/swarm.ts` — `TransferSwarm`: peer connectivity, per-peer control channels
-- `worklet/transfer/drive.ts` — the `@altersend/drive` chunk channel over Protomux; the only transfer path
+- `worklet/transfer/drive.ts` — the `@fylink/drive` chunk channel over Protomux; the only transfer path
 - `worklet/transfer/control-channel.ts` — per-peer control messages (offers, requests, progress, cancel)
 - `worklet/transfer/sender.ts` / `receiver.ts` — sender describes files on disk and serves chunks from them; receiver opens a drive channel per file and writes chunks straight to the target
 - `worklet/transfer/topic-auth.ts` — the join-code proof (see [Topic authentication](#topic-authentication))
@@ -86,7 +86,7 @@ Locale metadata, preference resolution, i18next setup, and bundled catalogs for 
 3. Both sides join the Hyperswarm topic; on connection they open control and drive channels over the noise-encrypted socket.
 4. **Topic authentication** — each side challenges the other to prove it holds the join code: the sender releases offers only to a proven receiver, and the receiver accepts offers only from a proven sender. See [Topic authentication](#topic-authentication).
 5. Sender broadcasts a `transfer-ready` message with file offers.
-6. Receiver requests each file over a `@altersend/drive` chunk channel, streaming chunks straight to disk. Progress flows back over the control channel → RPC → domain → UI.
+6. Receiver requests each file over a `@fylink/drive` chunk channel, streaming chunks straight to disk. Progress flows back over the control channel → RPC → domain → UI.
 
 A peer that does not speak the drive protocol (AlterSend 1.6 or older) fails the download with an "update AlterSend" message. New transfer work belongs in `packages/drive`.
 
@@ -119,7 +119,7 @@ The app is only ever a relay _client_ — it holds the relay's public key and ad
 
 ## Browser receiver
 
-`apps/web` is a receive-only client that runs in a plain browser — no install. It reuses the same transfer engine (`@altersend/drive` over Protomux) and the [topic-authentication](#topic-authentication) handshake; the only thing that differs is how it reaches the DHT.
+`apps/web` is a receive-only client that runs in a plain browser — no install. It reuses the same transfer engine (`@fylink/drive` over Protomux) and the [topic-authentication](#topic-authentication) handshake; the only thing that differs is how it reaches the DHT.
 
 A browser can't speak the UDP-based DHT directly, so it tunnels DHT operations over a WebSocket to a **hyperswarm-dht-relay**. The relay is **non-custodial** (`{ custodial: false }`): the browser generates and keeps its own keypair, so the relay only proxies traffic and the peer connection stays Noise-encrypted end to end — the relay is blind to content, exactly like the native blind relay.
 

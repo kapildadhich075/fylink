@@ -1,4 +1,4 @@
-import { canJoinFromDeepLink, extractJoinCode, joinSession } from '@altersend/domain'
+import { canJoinFromDeepLink, extractJoinCode, joinSession } from '@fylink/domain'
 import { bridgeApi, hasBridge } from '../api/bridgeApi'
 
 let started = false

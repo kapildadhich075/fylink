@@ -1,7 +1,7 @@
-import { Button, ExternalLink } from '@altersend/components'
-import { InfoIcon } from '@altersend/components/icons'
-import { reconnectSession } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, ExternalLink } from '@fylink/components'
+import { InfoIcon } from '@fylink/components/icons'
+import { reconnectSession } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { Popover } from '../../components/Popover'
 import { openSettingsPanel } from '../../components/Settings/settingsControl'
 

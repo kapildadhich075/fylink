@@ -1,4 +1,4 @@
-import { Button, Modal } from '@altersend/components'
+import { Button, Modal } from '@fylink/components'
 
 interface ConfirmDialogProps {
   open: boolean

@@ -1,5 +1,5 @@
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { HeroBackdrop } from '../../../HeroBackdrop'
 import { SectionShell } from '../SectionShell'
 import { PaywallComparison } from './PaywallComparison'

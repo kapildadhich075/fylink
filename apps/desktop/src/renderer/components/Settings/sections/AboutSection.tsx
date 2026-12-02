@@ -1,4 +1,4 @@
-import { MenuGroup, MenuItem, useTheme } from '@altersend/components'
+import { MenuGroup, MenuItem, useTheme } from '@fylink/components'
 import {
   ArrowUpRightIcon,
   DiscordIcon,
@@ -8,10 +8,10 @@ import {
   HeartIcon,
   LockIcon,
   XIcon
-} from '@altersend/components/icons'
-import type { IconComponent } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
-import { aboutLinkGroups, type AboutLinkKey } from '@altersend/domain'
+} from '@fylink/components/icons'
+import type { IconComponent } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
+import { aboutLinkGroups, type AboutLinkKey } from '@fylink/domain'
 import logo from '../../../../../../../assets/fylink.svg'
 import { bridgeApi } from '../../../api/bridgeApi'
 import { SectionShell } from './SectionShell'

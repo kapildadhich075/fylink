@@ -1,4 +1,4 @@
-import type { AutoAcceptStoragePort } from '@altersend/domain'
+import type { AutoAcceptStoragePort } from '@fylink/domain'
 
 const KEY = 'altersend.devices.autoAccept'
 

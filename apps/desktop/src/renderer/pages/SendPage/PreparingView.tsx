@@ -1,7 +1,7 @@
-import { Button, WaitingState } from '@altersend/components'
-import { SendIcon } from '@altersend/components/icons'
-import { clearSenderFlow } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, WaitingState } from '@fylink/components'
+import { SendIcon } from '@fylink/components/icons'
+import { clearSenderFlow } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 
 export function PreparingView() {
   const { t } = useTranslation(['send', 'common'])

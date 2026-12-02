@@ -1,5 +1,5 @@
 import { Directory, File, Paths } from 'expo-file-system'
-import type { WhatsNewStorage } from '@altersend/domain'
+import type { WhatsNewStorage } from '@fylink/domain'
 
 const DIRNAME = 'altersend'
 const SEEN_FILENAME = 'whats-new.version'

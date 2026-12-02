@@ -2,7 +2,7 @@ import {
   SYSTEM_LOCALE_PREFERENCE,
   normalizeLocalePreference,
   type LocalePreference
-} from '@altersend/locales'
+} from '@fylink/locales'
 import { Directory, File, Paths } from 'expo-file-system'
 
 const DIRNAME = 'altersend'

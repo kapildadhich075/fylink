@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { Button, LinkRow, useTheme } from '@altersend/components'
-import { MoreHorizontalIcon, PlusIcon, deviceIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, LinkRow, useTheme } from '@fylink/components'
+import { MoreHorizontalIcon, PlusIcon, deviceIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import {
   AddPairDeviceSheet,
   ConfirmDialog,

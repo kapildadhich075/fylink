@@ -1,7 +1,7 @@
-import { useTranslation } from '@altersend/locales'
-import { Button, ProTag, useTheme } from '@altersend/components'
-import { CheckIcon, LinkIcon } from '@altersend/components/icons'
-import { formatFileSize, WEB_LINK_MAX_LABEL } from '@altersend/domain'
+import { useTranslation } from '@fylink/locales'
+import { Button, ProTag, useTheme } from '@fylink/components'
+import { CheckIcon, LinkIcon } from '@fylink/components/icons'
+import { formatFileSize, WEB_LINK_MAX_LABEL } from '@fylink/domain'
 import { Popover } from '../../components/Popover'
 import { openSettingsPanel } from '../../components/Settings/settingsControl'
 

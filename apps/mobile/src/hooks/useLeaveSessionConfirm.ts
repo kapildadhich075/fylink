@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useNavigation } from 'expo-router'
 import { usePreventRemove } from 'expo-router/react-navigation'
-import { getLeaveSessionMessage, useTransferStore } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { getLeaveSessionMessage, useTransferStore } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import type { ConfirmDialogProps } from '@/src/components/ConfirmDialog'
 
 export const USER_BACK_ACTIONS = new Set(['GO_BACK', 'POP'])

@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { useTheme } from '@altersend/components'
-import { formatFileSize, WEB_LINK_MAX_LABEL } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@fylink/components'
+import { formatFileSize, WEB_LINK_MAX_LABEL } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { BottomSheet, SheetActions } from '@/src/components'
 import { Text } from '@/src/components/ThemedText'
 

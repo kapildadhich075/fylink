@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { MenuItem, useTheme } from '@altersend/components'
-import { PencilIcon, TrashIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { MenuItem, useTheme } from '@fylink/components'
+import { PencilIcon, TrashIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import { BottomSheet } from '../BottomSheet'
 
 interface DeviceActionsSheetProps {

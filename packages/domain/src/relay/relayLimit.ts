@@ -1,4 +1,4 @@
-import type { IncomingFileOffer } from '@altersend/core'
+import type { IncomingFileOffer } from '@fylink/core'
 import { NATIVE_RELAY_MAX_BYTES } from '../constants/transfer'
 import type { TransferConnectionType, TransferSessionState } from '../transfer/types'
 

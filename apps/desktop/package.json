@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/desktop",
+  "name": "@fylink/desktop",
   "productName": "AlterSend",
   "displayName": "Fylink",
   "version": "2.1.0",
@@ -35,10 +35,10 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@altersend/components": "2.1.0",
-    "@altersend/core": "2.1.0",
-    "@altersend/domain": "2.1.0",
-    "@altersend/locales": "2.1.0",
+    "@fylink/components": "2.1.0",
+    "@fylink/core": "2.1.0",
+    "@fylink/domain": "2.1.0",
+    "@fylink/locales": "2.1.0",
     "@sentry/electron": "^7.13.0",
     "b4a": "^1.8.0",
     "bare-rpc": "^1.2.0",

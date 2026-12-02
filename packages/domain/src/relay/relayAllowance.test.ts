@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { IncomingFileOffer } from '@altersend/core'
+import type { IncomingFileOffer } from '@fylink/core'
 import { groupReceiveRows, type DownloadItemState } from '../receive/downloadModel'
 import {
   includesLockedOffer,

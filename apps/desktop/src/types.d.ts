@@ -36,15 +36,15 @@ declare global {
     relativePath?: string
   }
 
-  type DownloadFileRequest = import('@altersend/core').DownloadFileRequest
-  type DownloadFilesReply = import('@altersend/core').DownloadFilesReply
-  type DisconnectReply = import('@altersend/core').DisconnectReply
-  type HostReply = import('@altersend/core').HostReply
-  type JoinReply = import('@altersend/core').JoinReply
-  type RendererTransferEvent = import('@altersend/core').RendererTransferEvent
-  type ShareFilesReply = import('@altersend/core').ShareFilesReply
-  type TransferWorkerClient = import('@altersend/core').WorkerClient
-  type TransferMethod = import('@altersend/core').TransferMethod
+  type DownloadFileRequest = import('@fylink/core').DownloadFileRequest
+  type DownloadFilesReply = import('@fylink/core').DownloadFilesReply
+  type DisconnectReply = import('@fylink/core').DisconnectReply
+  type HostReply = import('@fylink/core').HostReply
+  type JoinReply = import('@fylink/core').JoinReply
+  type RendererTransferEvent = import('@fylink/core').RendererTransferEvent
+  type ShareFilesReply = import('@fylink/core').ShareFilesReply
+  type TransferWorkerClient = import('@fylink/core').WorkerClient
+  type TransferMethod = import('@fylink/core').TransferMethod
   type TransferMethodArgs<T extends TransferMethod> = TransferWorkerClient[T] extends (
     ...args: infer Args
   ) => Promise<any>

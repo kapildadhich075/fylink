@@ -6,7 +6,7 @@ import {
   useReceiveDownloads,
   useReceiveStep,
   useTransferStore
-} from '@altersend/domain'
+} from '@fylink/domain'
 import { ReceiveConnectFailureView, ReceiveConnectingView } from '@/src/transfer/receive'
 import { exitToReceiveTab } from '@/src/transfer/receive/utils/exitToReceiveTab'
 import { USER_BACK_ACTIONS } from '@/src/hooks/useLeaveSessionConfirm'

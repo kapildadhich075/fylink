@@ -1,7 +1,7 @@
-import { useTheme } from '@altersend/components'
-import { AlertCircleIcon } from '@altersend/components/icons'
-import { buildJoinUrl } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@fylink/components'
+import { AlertCircleIcon } from '@fylink/components/icons'
+import { buildJoinUrl } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import { ScreenIntro, StatusCard } from '../../components'
 
 export interface TooLargeScreenProps {

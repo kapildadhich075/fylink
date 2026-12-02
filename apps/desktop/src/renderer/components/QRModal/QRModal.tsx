@@ -1,6 +1,6 @@
-import { buildJoinUrl } from '@altersend/domain'
-import { Modal } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { buildJoinUrl } from '@fylink/domain'
+import { Modal } from '@fylink/components'
+import { useTranslation } from '@fylink/locales'
 import { QRCode } from '../QRCode'
 
 interface QRModalProps {

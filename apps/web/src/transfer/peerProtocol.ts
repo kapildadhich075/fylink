@@ -1,11 +1,11 @@
 import Protomux from 'protomux'
 import c from 'compact-encoding'
-import { DRIVE_PROTOCOL, chunkEncoding } from '@altersend/drive/transport'
-import { CONTROL_PROTOCOL, PROTOCOL_VERSION } from '@altersend/core/protocol'
-import type { ChunkHeader, ControlMessage as DriveMessage, DriveChannel } from '@altersend/drive'
+import { DRIVE_PROTOCOL, chunkEncoding } from '@fylink/drive/transport'
+import { CONTROL_PROTOCOL, PROTOCOL_VERSION } from '@fylink/core/protocol'
+import type { ChunkHeader, ControlMessage as DriveMessage, DriveChannel } from '@fylink/drive'
 
-export type { FileOffer, TextOffer } from '@altersend/core'
-import type { TransferOffer } from '@altersend/core'
+export type { FileOffer, TextOffer } from '@fylink/core'
+import type { TransferOffer } from '@fylink/core'
 
 export interface TransferReady {
   type: 'transfer-ready'

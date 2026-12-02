@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import { Button, Input, Modal } from '@altersend/components'
-import { ClipboardIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, Input, Modal } from '@fylink/components'
+import { ClipboardIcon } from '@fylink/components/icons'
+import { useTranslation } from '@fylink/locales'
 import { bridgeApi } from '../../api/bridgeApi'
 
 interface PairingJoinModalProps {

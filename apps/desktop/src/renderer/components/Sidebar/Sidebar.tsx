@@ -4,11 +4,11 @@ import {
   PanelLeftOpenIcon,
   SendIcon,
   SlidersHorizontalIcon
-} from '@altersend/components/icons'
-import { useTransferStore } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@fylink/components/icons'
+import { useTransferStore } from '@fylink/domain'
+import { useTranslation } from '@fylink/locales'
 import logo from '../../../../../../assets/fylink.svg'
-import { Button, ListItem } from '@altersend/components'
+import { Button, ListItem } from '@fylink/components'
 import { openSettingsPanel } from '../Settings'
 
 export type TransferTab = 'send' | 'receive'
